@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>PETROVIETNAM GAS</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Logo -->
+  <link rel="icon" type="image/png" href="../public/logo.png" />
+
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+  <!-- font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    body {
+      font-family: "Roboto", sans-serif !important;
+    }
+
+    .banner-swiper-button-next,
+    .banner-swiper-button-prev {
+      color: rgba(0, 0, 0, 0.6);
+      width: 40px;
+      height: 40px;
+    }
+  </style>
+</head>
+
+<body>
+  <button id="backToTopBtn"
+    class="hidden fixed bottom-6 right-6 bg-[#2b398b] text-white px-4 py-2 rounded-full shadow-lg hover:bg-[#1f2f6a] transition-all duration-300 z-50">
+    <i class="fa fa-angle-up"></i>
+  </button>
+  <!-- Top Info Bar -->
+  <div class="bg-white px-6 py-2 flex flex-col sm:flex-row justify-between items-center text-sm text-gray-700">
+    <div class="flex items-center gap-4 flex-col lg:flex-row">
+      <img src="./public/pvgas_logo.gif" alt="Logo" class="h-20 w-auto">
+      <div class="flex flex-col text-center">
+        <span class="font-semibold uppercase text-[#3e4a94]">Tổng công ty khí Việt Nam - CTCP</span>
+        <span class="font-semibold uppercase text-[#3e4a94]">CÔNG TY CỔ PHẦN KINH DOANH LPG VIỆT NAM</span>
+      </div>
+    </div>
+    <div class="mt-2 sm:mt-0 hidden md:block">
+      <img src="./public/phone.jpg" alt="0979389268" class="h-20 ">
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="sticky top-0 z-50 bg-[#2b398b] text-white shadow">
+    <div class=" mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-14">
+        <div class="hidden md:flex gap-6 items-center uppercase">
+          <a href="#" class="hover:text-gray-200">Trang chủ</a>
+          <a href="#band" class="hover:text-gray-200">Giới thiệu</a>
+          <a href="#tour" class="hover:text-gray-200">Dự án</a>
+          <a href="#network" class="hover:text-gray-200">Mạng lưới hoạt động</a>
+          <a href="#contact" class="hover:text-gray-200">Sản phẩm - Dịch vụ</a>
+
+          <!-- Dropdown -->
+          <div class="relative group">
+            <button class="hover:text-gray-200 focus:outline-none "><span class="uppercase">Về chúng tôi </span><i
+                class="fa fa-caret-down"></i></button>
+            <div
+              class="absolute hidden group-hover:block bg-[#2b398b] text-white mt-2 py-2 w-48 rounded shadow-lg uppercase">
+              <a href="#" class="block px-4 py-2 hover:bg-gray-100">Liên hệ</a>
+              <a href="#" class="block px-4 py-2 hover:bg-gray-100">Lịch sử hình thành</a>
+            </div>
+          </div>
+        </div>
+        <!-- Language Switcher (Flag icon) -->
+        <div class="md:flex items-center space-x-2 hidden ">
+
+          <a href="#" class="block py-1 hover:bg-gray-100"><img src="./public/vn.png" class="h-7 inline">
+          </a>
+          <a href="#" class="block py-1 hover:bg-gray-100"><img src="./public/en.png" class="h-7 inline">
+          </a>
+          <a href="#" class="block py-1 hover:bg-gray-100"><img src="./public/cn.png" class="h-7 inline">
+          </a>
+          <a href="#" class="block py-1 hover:bg-gray-100"><img src="./public/jp.png" class="h-7 inline">
+          </a>
+
+        </div>
+
+        <!-- Menu toggle button (RIGHT aligned) -->
+        <button id="menuBtn" class="text-white text-2xl md:hidden m-3 text-right">
+          <i class="fa fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu Slide In -->
+    <div id="mobileMenu"
+      class="fixed top-0 right-0 w-64 h-full bg-[#2b398b] text-white transform translate-x-full transition-transform duration-300 z-50">
+      <button id="closeMenuBtn" class="mb-4 text-white text-right w-full">
+        <i class="fa fa-times text-xl mr-5 font-regular"></i>
+      </button>
+      <nav class="px-6 uppercase text-sm space-y-3">
+        <a href="#" class="block hover:text-green-700">Trang chủ</a>
+        <a href="#band" class="block hover:text-green-700">Giới thiệu</a>
+        <a href="#tour" class="block hover:text-green-700">Dự án</a>
+        <a href="#network" class="block hover:text-green-700">Mạng lưới hoạt động</a>
+        <a href="#contact" class="block hover:text-green-700">Sản phẩm - Dịch vụ</a>
+        <a href="#" class="block hover:text-green-700">Khí dầu mỏ hoá lỏng (LPG)</a>
+        <a href="#" class="block hover:text-green-700">Khí thiên nhiên hoá lỏng (LNG)</a>
+        <a href="#" class="block hover:text-green-700">Dịch vụ</a>
+      </nav>
+    </div>
+  </nav>
+
+  <!-- Font Awesome (for icons) -->
+  <!-- <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script> -->
+
+
+  <!-- Page content -->
+  <div class="w3-content" style="max-width:2000px">
+    <!-- Swiper -->
+    <div class="swiper myBannerSwiper">
+      <div class="swiper-wrapper">
+        <div class="banner-swiper-slide swiper-slide">
+          <img src="../public/banner_4.png" style="width:100%" />
+        </div>
+        <div class="banner-swiper-slide swiper-slide">
+          <img src="../public/banner_3.png" style="width:100%" />
+        </div>
+        <div class="banner-swiper-slide swiper-slide">
+          <img src="../public/banner_2.png" style="width:100%" />
+        </div>
+        <div class="banner-swiper-slide swiper-slide">
+          <img src="../public/banner_1.png" style="width:100%" />
+        </div>
+      </div>
+
+      <!-- Add Pagination (dots) -->
+      <div class="banner-swiper-pagination swiper-pagination"></div>
+
+      <!-- Add Navigation Arrows -->
+      <div class="banner-swiper-button-next swiper-button-next"></div>
+      <div class="banner-swiper-button-prev swiper-button-prev"></div>
+    </div>
+
+
+    <!-- The Band Section -->
+    <div class="max-w-6xl mx-auto text-center py-16 px-4" id="band">
+      <p class="text-3xl font-semibold tracking-wide mb-2">PETROVIETNAM GAS</p>
+      <p class="text-gray-500 mb-6">Đơn vị cung cấp gas công nghiệp chất lượng hàng đầu Việt Nam</p>
+      <p class="text-justify text-base text-gray-700">
+        Công ty Cổ phần Kinh doanh LPG Việt Nam (PV GAS LPG) là đơn vị duy nhất thuộc Tập đoàn Dầu khí Quốc gia Việt Nam
+        và Tổng công ty Khí Việt Nam được phép sản xuất và kinh doanh bình gas mang thương hiệu PETROVIETNAM GAS trên
+        toàn lãnh thổ Việt Nam.
+      </p>
+      <p class="text-justify text-base text-gray-700 mb-10">
+        Sản phẩm mang thương hiệu PETROVIETNAM GAS là một trong những thương hiệu mạnh trong thị trường kinh doanh LPG
+        tại Việt Nam. Sản phẩm mang thương hiệu PETROVIETNAM GAS được người tiêu dùng trên toàn quốc tin tưởng lựa chọn
+        và đánh giá cao về uy tín và chất lượng gas trong suốt 20 năm qua. PV GAS LPG là doanh nghiệp duy nhất kinh
+        doanh sản phẩm mang thương hiệu PETROVIETNAM GAS trên toàn quốc. Hiện nay, Công ty đang chiếm lĩnh thị phần lớn
+        nhất tại khu vực phía Bắc và là một trong ba đơn vị có thị phần lớn nhất cả nước
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-8">
+        <!-- Ảnh 1 -->
+        <div class="flex flex-col items-center">
+          <p class="mb-3 font-semibold">Khí thiên nhiên hoá lỏng</p>
+          <img src="../public/lng.jpg" alt="LNG" class="rounded w-full h-[200px] object-cover" />
+        </div>
+
+        <!-- Ảnh 2 -->
+        <div class="flex flex-col items-center">
+          <p class="mb-3 font-semibold">Khí dầu mỏ hoá lỏng</p>
+          <img src="../public/lpg_cong_nghiep.png" alt="LPG" class="rounded w-full h-[200px] object-cover" />
+        </div>
+
+        <!-- Ảnh 3 -->
+        <div class="flex flex-col items-center">
+          <p class="mb-3 font-semibold">Dịch vụ kỹ thuật</p>
+          <img src="../public/thiconggas.jpg" alt="Service" class="rounded w-full h-[200px] object-cover" />
+        </div>
+      </div>
+    </div>
+
+    <!-- The Tour Section -->
+    <section class="bg-[#2b398b] text-white py-16" id="tour">
+      <div class="max-w-6xl mx-auto px-4 text-center">
+        <p class="text-3xl uppercase font-bold mb-2">Dịch vụ và giải pháp gas công nghiệp</p>
+        <p class="italic text-white/80 mb-8">Chúng tôi đem đến dịch vụ tốt nhất</p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3  gap-8">
+          <!-- Project Card 1 -->
+          <div class="bg-white text-black rounded-lg shadow overflow-hidden">
+            <img src="../public/dichvu_1.jpg" alt="Sản xuất LNG" class="w-full h-48 object-cover">
+            <div class="p-6">
+              <p class="font-bold text-lg mb-1">Tư vấn, thiết kế, bảo dưỡng và sửa chữa hệ thống gas</p>
+              <p class="mb-4 text-sm">Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+              <div class="flex justify-center">
+                <button
+                  class="bg-[#2b398b] text-white text-center overflow-hidden no-underline cursor-pointer whitespace-nowrap px-4 py-2 rounded hover:bg-blue-700 transition"
+                  onclick="document.getElementById('ticketMdal').style.display='block'">
+                  Xem chi tiết
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 2 -->
+          <div class="bg-white text-black rounded-lg shadow overflow-hidden">
+            <img src="../public/dichvu_2.jpg" alt="Bồn chứa khí" class="w-full h-48 object-cover">
+            <div class="p-6">
+              <p class="font-bold text-lg mb-1">Kiểm định, giám định kỹ thuật an toàn chai chứa LPG</p>
+              <p class="mb-4 text-sm">Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+              <div class="flex justify-center">
+                <button
+                  class="bg-[#2b398b] text-white text-center overflow-hidden no-underline cursor-pointer whitespace-nowrap px-4 py-2 rounded hover:bg-blue-700 transition"
+                  onclick="document.getElementById('ticketMdal').style.display='block'">
+                  Xem chi tiết
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 3 -->
+          <div class="bg-white text-black rounded-lg shadow overflow-hidden">
+            <img src="../public/dichvu_3.png" alt="Trạm chiết nạp tại Vũng Tàu" class="w-full h-48 object-cover">
+            <div class="p-6">
+              <p class="font-bold text-lg mb-1">Vận tải khí hoá lỏng và sản phẩm dầu khí</p>
+              <p class="mb-4 text-sm">Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+              <div class="flex justify-center">
+                <button
+                  class="bg-[#2b398b] text-white text-center overflow-hidden no-underline cursor-pointer whitespace-nowrap px-4 py-2 rounded hover:bg-blue-700 transition"
+                  onclick="document.getElementById('ticketMdal').style.display='block'">
+                  Xem chi tiết
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Contact Section -->
+    <div class="max-w-6xl w3-content w3-padding-64" id="contact">
+      <p class="text-3xl uppercase font-semibold text-center">Liên hệ với chúng tôi</p>
+      <p class="w3-opacity text-center"><i>Để lại thông tin của bạn và chúng tôi sẽ liên lạc</i></p>
+
+      <!-- Flex Container -->
+      <div class="flex flex-col md:flex-row gap-10 justify-center items-start mt-6">
+        <!-- Bên trái: Thông tin liên hệ -->
+        <div class="space-y-4 sm:max-w-[500px]">
+          <div class="flex items-center gap-3">
+            <div class="min-w-[24px] text-center pt-1">
+              <i class="fa fa-map-marker text-lg w-6 text-center mt-1 w-[30px]"></i>
+            </div>
+            <p class="leading-relaxed">
+              Tầng 11 - Tòa nhà Viện Dầu Khí Việt Nam, Số 167 Trung Kính, Phường Yên Hòa, Quận Cầu Giấy, TP. Hà Nội
+          </div>
+
+          <div class="flex items-center gap-3">
+            <div class="min-w-[24px] text-center">
+              <i class="fa fa-phone text-lg w-6 text-center"></i>
+            </div>
+            <p class="leading-relaxed">SĐT: 0979.389.268</p>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <div class="min-w-[24px] text-center">
+              <i class="fa fa-envelope text-lg w-6 text-center"></i>
+            </div>
+            <p class="leading-relaxed">Email: gascnmienbac@gmail.com</p>
+          </div>
+        </div>
+
+        <!-- Bên phải: Form -->
+        <form class="flex flex-col gap-4 w-full max-w-md mx-auto sm:mx-0 ">
+          <div>
+            <input type="text" placeholder="Họ Tên" class="w-full border rounded px-4 py-2" />
+          </div>
+          <div>
+            <input type="text" placeholder="Địa chỉ" class="w-full border rounded px-4 py-2" />
+          </div>
+          <div>
+            <input type="phone" placeholder="Số điện thoại" class="w-full border rounded px-4 py-2" />
+          </div>
+          <div>
+            <input type="email" placeholder="Email" class="w-full border rounded px-4 py-2" />
+          </div>
+          <textarea placeholder="Lời nhắn" class="w-full border px-4 py-2 h-20 resize-none"></textarea>
+          <div class="flex items-center gap-4">
+            <input type="text" id="captchaInput" placeholder="Nhập mã xác nhận"
+              class="w-full border rounded px-4 py-2" />
+            <span id="captchaText" class="font-semibold text-lg select-none border px-2 py-[6px]"></span>
+          </div>
+
+          <button type="submit"
+            class="bg-[#2b398b] self-end mt-4 px-6 py-2 text-white rounded cursor-pointer hover:bg-blue-700">
+            Gửi
+          </button>
+        </form>
+
+      </div>
+
+    </div>
+
+
+    <!-- End Page Content -->
+  </div>
+
+  <!-- Image of location/map -->
+  <img src="../public/banner_1.png" class="w3-image w-full">
+  <!-- Partners and customers -->
+  <div class="max-w-6xl mx-auto px-4 py-8">
+    <div class="w-full flex items-center justify-center py-6">
+      <p class="uppercase font-semibold text-3xl">Đối tác của chúng tôi</p>
+    </div>
+    <div class="grid grid-cols-3 sm:grid-cols-6 gap-4 px-[120px] mb-5 w-full">
+      <div class="flex justify-center items-center">
+        <img src="../public/partner/1.png" alt="Partner 1" class="h-20 object-contain w-full" />
+      </div>
+      <div class="flex justify-center items-center">
+        <img src="../public/partner/2.png" alt="Partner 2" class="h-20 object-contain w-full" />
+      </div>
+      <div class="flex justify-center items-center">
+        <img src="../public/partner/3.png" alt="Partner 3" class="h-20 object-contain w-full" />
+      </div>
+      <div class="flex justify-center items-center">
+        <img src="../public/partner/4.png" alt="Partner 4" class="h-20 object-contain w-full" />
+      </div>
+      <div class="flex justify-center items-center">
+        <img src="../public/partner/5.png" alt="Partner 5" class="h-20 object-contain w-full" />
+      </div>
+      <div class="flex justify-center items-center">
+        <img src="../public/partner/6.png" alt="Partner 6" class="h-20 object-contain w-full" />
+      </div>
+      <div class="flex justify-center items-center">
+        <img src="../public/partner/7.png" alt="Partner 7" class="h-20 object-contain w-full" />
+      </div>
+      <div class="flex justify-center items-center">
+        <img src="../public/partner/8.png" alt="Partner 8" class="h-20 object-contain w-full" />
+      </div>
+      <div class="flex justify-center items-center">
+        <img src="../public/partner/9.png" alt="Partner 9" class="h-20 object-contain w-full" />
+      </div>
+      <div class="flex justify-center items-center">
+        <img src="../public/partner/10.jpg" alt="Partner 10" class="h-20 object-contain w-full" />
+      </div>
+      <div class="flex justify-center items-center">
+        <img src="../public/partner/11.jpg" alt="Partner 11" class="h-20 object-contain w-full" />
+      </div>
+      <div class="flex justify-center items-center">
+        <img src="../public/partner/12.png" alt="Partner 12" class="h-20 object-contain w-full" />
+      </div>
+    </div>
+
+  </div>
+
+
+  <!-- Footer -->
+  <footer class="bg-[#1f2937] text-white pt-10 pb-4 px-6">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-12 gap-8">
+
+      <!-- Cột 1: Logo -->
+      <div class="sm:col-span-3 flex flex-col items-start">
+        <img src="../public/pvgas_logo.gif" alt="PETROVIETNAM GAS" class="w-48 mb-4" />
+        <!-- <p class="text-lg font-semibold">CÔNG TY CỔ PHẦN KINH DOANH LPG VIỆT NAM</p> -->
+      </div>
+
+      <!-- Cột 2: Menu -->
+      <div class="sm:col-span-2">
+        <h3 class="text-lg font-semibold mb-4 uppercase">Danh mục</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:underline">Dự án</a></li>
+          <li><a href="#" class="hover:underline">Sản phẩm</a></li>
+          <li><a href="#" class="hover:underline">Dịch vụ</a></li>
+          <li><a href="#" class="hover:underline">Tin tức</a></li>
+        </ul>
+      </div>
+
+      <!-- Cột 3: Chi nhánh -->
+      <div class="sm:col-span-6">
+        <h3 class="text-lg font-semibold mb-4 uppercase">Trạm chiêt nạp</h3>
+        <ul class="space-y-2 text-sm">
+          <li>Trạm chiết nạp LPG Hà Nội - Thôn Tế Xuyên, xã Đình Xuyên, huyện Gia Lâm, TP Hà Nội</li>
+          <li>Trạm chiết nạp LPG Nam Định - Xã Tân Thành, huyện Vụ Bản, tỉnh Nam Định</li>
+          <li>Trạm chiết nạp LPG Hải Phòng - 378 Hùng Vương, phường Hùng Vương, quận Hồng Bàng, TP Hải Phòng</li>
+          <li>Trạm chiết nạp LPG Phú Thọ - Cụm CN Lâm Thao, xã Phùng Nguyên, huyện Lâm Thao, tỉnh Phú Thọ</li>
+          <li>Trạm chiết nạp LPG Thái Nguyên - Cụm CN số 5, khu trung tâm số 7, phường Tân Thành, TP Thái Nguyên</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="text-white px-[64px] w-full py-4 flex flex-col items-center justify-center">
+      <div>
+        <p class="text-md"><i class="fa fa-copyright"></i> CÔNG TY CỔ PHẦN KINH DOANH LPG VIỆT NAM</a></p>
+      </div>
+      <p class="text-md">Địa chỉ: Tầng 11 - Tòa nhà Viện Dầu Khí Việt Nam, Số 167 Trung Kính
+        , Phường Yên Hòa, Quận Cầu Giấy, TP. Hà Nội</p>
+      <div class="">
+        <a href="https://www.facebook.com/petrovietnamgasMB">
+          <i class="fa fa-facebook-official w3-hover-opacity"></i>
+        </a>
+        <i class="fa fa-envelope w3-hover-opacity"></i>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <script>
+    // document.addEventListener("DOMContentLoaded", function () {
+    // Handle mobile menu
+    const menuBtn = document.getElementById('menuBtn');
+    const closeMenuBtn = document.getElementById('closeMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    console.log(mobileMenu.classList);
+
+
+    if (menuBtn && closeMenuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.remove('translate-x-full');
+      });
+
+      closeMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.add('translate-x-full');
+      });
+    } else {
+      console.error("❌ Một hoặc nhiều phần tử không tồn tại.");
+    }
+
+    const swiper = new Swiper(".myBannerSwiper", {
+      loop: true,
+      autoplay: {
+        delay: 3000,
+        disableOnInteraction: false,
+      },
+      pagination: {
+        el: ".banner-swiper-pagination",
+        clickable: true,
+      },
+      navigation: {
+        nextEl: ".banner-swiper-button-next",
+        prevEl: ".banner-swiper-button-prev",
+      },
+    });
+
+
+    // When the user clicks anywhere outside of the modal, close it
+    var modal = document.getElementById('ticketModal');
+    window.onclick = function (event) {
+      if (event.target == modal) {
+        modal.style.display = "none";
+      }
+    }
+
+    // Captcha
+    let currentCaptcha = '';
+
+    function generateCaptcha() {
+      const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+      currentCaptcha = Array.from({ length: 6 }, () => chars[Math.floor(Math.random() * chars.length)]).join('');
+      document.getElementById("captchaText").innerText = currentCaptcha;
+    }
+
+    function validateCaptcha(input) {
+      return input.toUpperCase() === currentCaptcha;
+    }
+
+    generateCaptcha(); // khởi tạo ban đầu
+
+    // Scroll Top
+    const backToTopBtn = document.getElementById("backToTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 300) {
+        backToTopBtn.classList.remove("hidden");
+      } else {
+        backToTopBtn.classList.add("hidden");
+      }
+    });
+
+    backToTopBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    })
+  </script>
+  <script src="./assets/js/validation.js"></script>
+</body>
+
+</html>
