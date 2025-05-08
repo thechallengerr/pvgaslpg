@@ -7,7 +7,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- Logo -->
   <link rel="icon" type="image/png" href="../images/logo.png" />
-
+  <link rel="stylesheet" href="./assets/css/main.css">
   <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
   <!-- font -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -36,6 +36,18 @@
     <i class="fa fa-angle-up"></i>
   </button>
   <!-- Top Info Bar -->
+  <div class="flex items-center h-14 px-4 bg-[#2b398b] space-x-4">
+    <div class="text-white font-semibold whitespace-nowrap">
+      Giá bán lẻ gas tháng 05/2025
+    </div>
+    <div class="relative overflow-hidden h-6 flex-1">
+      <div id="gas-display"
+        class="absolute w-full text-white opacity-0 translate-y-full transition-all duration-500 font-medium grid grid-cols-3 gap-2 text-md text-center">
+        <!-- Nội dung động -->
+      </div>
+    </div>
+  </div>
+
   <div class="bg-white px-6 py-2 flex flex-col sm:flex-row justify-between items-center text-sm text-gray-700">
     <div class="flex items-center gap-4 flex-col lg:flex-row">
       <img src="./images/pvgas_logo.gif" alt="Logo" class="h-20 w-auto">
@@ -248,7 +260,7 @@
       <p class="w3-opacity text-center"><i>Để lại thông tin của bạn và chúng tôi sẽ liên lạc</i></p>
 
       <!-- Flex Container -->
-      <div class="flex flex-col md:flex-row gap-10 justify-center items-start mt-6">
+      <div class="flex flex-col md:flex-row gap-10 justify-center items-start mt-6 sm:p-0 px-5 ">
         <!-- Bên trái: Thông tin liên hệ -->
         <div class="space-y-4 sm:max-w-[500px]">
           <div class="flex items-center gap-3">
@@ -275,7 +287,7 @@
         </div>
 
         <!-- Bên phải: Form -->
-        <form class="flex flex-col gap-4 w-full max-w-md mx-auto sm:mx-0 " id="infoForm">
+        <form class="flex flex-col gap-4 w-full max-w-md mx-auto " id="infoForm">
           <div>
             <input type="text" placeholder="Họ Tên" class="w-full border rounded px-4 py-2" />
           </div>
@@ -412,6 +424,37 @@
 
   <script>
     // document.addEventListener("DOMContentLoaded", function () {
+
+    const display = document.getElementById('gas-display');
+    let gasData = [];
+    let index = 0;
+
+    async function loadGasPrices() {
+      const res = await fetch('./assets/data/gasprice.json');
+      gasData = await res.json();
+      showNext();
+      setInterval(showNext, 3000);
+    }
+
+    function showNext() {
+      if (!gasData.length) return;
+
+      const item = gasData[index % gasData.length];
+      display.classList.remove('opacity-100', 'translate-y-0');
+      display.classList.add('opacity-0', 'translate-y-full');
+
+      setTimeout(() => {
+        display.innerHTML = `<div class="">${item.area}</div>
+          <div>Bình 12kg  : ${item.price12}</div>
+          <div>Bình 45kg  : ${item.price45}</div>`;
+        display.classList.remove('opacity-0', 'translate-y-full');
+        display.classList.add('opacity-100', 'translate-y-0');
+      }, 200);
+
+      index++;
+    }
+
+    loadGasPrices();
     // Handle mobile menu
     const menuBtn = document.getElementById('menuBtn');
     const closeMenuBtn = document.getElementById('closeMenuBtn');
