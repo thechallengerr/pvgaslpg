@@ -18,7 +18,11 @@ function isValidEmail(email) {
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 }
 
-document.querySelector('form').addEventListener('submit', async function (e) {
+
+const form = document.getElementById("infoForm");
+console.log(form);
+
+form.addEventListener('submit', async function (e) {
   e.preventDefault();
   clearErrors();
 
@@ -91,6 +95,7 @@ document.querySelector('form').addEventListener('submit', async function (e) {
 
     const data = await res.json();
     alert(data.message || "Gửi thành công!");
+    form.reset();
     if (data.status === 'error') {
       alert(data.message);
       return;
