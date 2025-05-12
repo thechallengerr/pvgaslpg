@@ -1,0 +1,62 @@
+/* Responsive tab scroll for mobile */
+@media (max-width: 640px) {
+  #networkTabs {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+  }
+
+  #networkTabs button {
+    min-width: 220px;
+  }
+
+  #networkTabContents {
+    flex-direction: column !important;
+  }
+
+  #networkTabContents img {
+    max-width: 100%;
+    height: 200px;
+  }
+}
+
+.network-tab {
+  background: transparent;
+  color: #374151;
+  border: none;
+  border-radius: 9999px;
+  font-weight: 600;
+  transition: background 0.2s, color 0.2s;
+  cursor: pointer;
+}
+
+.network-tab.active {
+  background: #2b398b;
+  color: #fff;
+  box-shadow: 0 2px 8px 0 #2b398b33;
+  z-index: 2;
+}
+
+#networkTabContents {
+  min-height: 340px;
+  transition: 1s ease;
+}
+
+#networkTabContents.tab-active-shadow {
+  box-shadow: 0 4px 24px 0 #2b398b33;
+}
+
+.fade-in {
+  animation: fadeInTab 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes fadeInTab {
+  from {
+    opacity: 0;
+    transform: translateX(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0px);
+  }
+}
