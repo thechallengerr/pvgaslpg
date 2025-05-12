@@ -62,23 +62,60 @@
     <!-- Nội dung chính -->
     <main class="flex-1 bg-white rounded-lg shadow p-6">
       <h1 class="text-3xl font-bold mb-8 text-center uppercase text-pvgas">Thông tin liên hệ</h1>
-      <div class="space-y-8 mb-10">
-        <ul class="space-y-4 text-lg">
-          <li class="flex items-start gap-3">
-            <span class="min-w-[28px] text-2xl pt-1"><i class="fa fa-map-marker"></i></span>
-            <span>Tầng 11 - Tòa nhà Viện Dầu Khí Việt Nam, Số 167 Trung Kính, Phường Yên Hòa, Quận Cầu Giấy, TP. Hà
-              Nội</span>
-          </li>
-          <li class="flex items-start gap-3">
-            <span class="min-w-[28px] text-2xl pt-1"><i class="fa fa-phone"></i></span>
-            <span>SĐT: <a href="tel:0979389268" class="text-blue-700 hover:underline">0979.389.268</a></span>
-          </li>
-          <li class="flex items-start gap-3">
-            <span class="min-w-[28px] text-2xl pt-1"><i class="fa fa-envelope"></i></span>
-            <span>Email: <a href="mailto:gascnmienbac@gmail.com"
-                class="hover:underline">gascnmienbac@gmail.com</a></span>
-          </li>
-        </ul>
+      <div class="max-w-2xl mx-auto w-full mb-10">
+        <!-- Thông tin liên hệ -->
+        <div class="space-y-4 mb-8">
+          <div class="flex items-center gap-3">
+            <div class="min-w-[24px] text-center pt-1">
+              <i class="fa fa-map-marker text-lg w-6 text-center mt-1 w-[30px]"></i>
+            </div>
+            <p class="leading-relaxed">
+              Tầng 11 - Tòa nhà Viện Dầu Khí Việt Nam, Số 167 Trung Kính, Phường Yên Hòa, Quận Cầu Giấy, TP. Hà Nội
+            </p>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="min-w-[24px] text-center">
+              <i class="fa fa-phone text-lg w-6 text-center"></i>
+            </div>
+            <a href="tel:0979389268" class="leading-relaxed">SĐT: 0979.389.268</a>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="min-w-[24px] text-center">
+              <i class="fa fa-envelope text-lg w-6 text-center"></i>
+            </div>
+            <p class="leading-relaxed">Email: gascnmienbac@gmail.com</p>
+          </div>
+          <div>
+            <p class="leading-relaxed">Để không ngừng nâng cao chất lượng dịch vụ và đáp ứng tốt hơn nữa các yêu cầu của
+              Quý khách, chúng tôi mong muốn nhận được các thông tin phản hồi. Nếu Quý khách có bất kỳ thắc mắc hoặc
+              đóng góp nào, xin vui lòng liên hệ trực tiếp hoặc điền thông tin vào mẫu sau gửi về cho chúng tôi. Chúng
+              tôi sẽ phản hồi lại Quý khách trong thời gian sớm nhất.</p>
+          </div>
+        </div>
+        <!-- Form liên hệ -->
+        <form class="flex flex-col gap-4 w-full" id="infoForm">
+          <div>
+            <input type="text" placeholder="Họ Tên" class="w-full border rounded px-4 py-2" />
+          </div>
+          <div>
+            <input type="text" placeholder="Địa chỉ" class="w-full border rounded px-4 py-2" />
+          </div>
+          <div>
+            <input type="phone" placeholder="Số điện thoại" class="w-full border rounded px-4 py-2" />
+          </div>
+          <div>
+            <input type="email" placeholder="Email" class="w-full border rounded px-4 py-2" />
+          </div>
+          <textarea placeholder="Lời nhắn" class="w-full border px-4 py-2 h-20 resize-none"></textarea>
+          <div class="flex items-center gap-4">
+            <input type="text" id="captchaInput" placeholder="Nhập mã xác nhận"
+              class="w-full border rounded px-4 py-2" />
+            <span id="captchaText" class="font-semibold text-lg select-none border px-2 py-2 bg-white"></span>
+          </div>
+          <button type="submit"
+            class="mt-4 px-6 py-2 text-white rounded cursor-pointer hover:bg-blue-700 transition-all"
+            style="opacity:1;background-color: #2b398b;">Gửi</button>
+        </form>
       </div>
       <div class="w-full h-[400px] mb-10 rounded-lg overflow-hidden shadow">
         <iframe class="w-full h-full border-0" style="min-height:400px" loading="lazy" allowfullscreen
@@ -94,6 +131,7 @@
     </main>
   </div>
   <div id="footer-include"></div>
+
   <script>
     async function includeHTML(id, file) {
       const res = await fetch(file);
@@ -172,6 +210,118 @@
           link.classList.add('active');
         } else {
           link.classList.remove('active');
+        }
+      });
+    });
+    // Sinh mã xác nhận giống trang chủ
+    // Captcha
+
+    document.addEventListener('DOMContentLoaded', function () {
+      let currentCaptcha = '';
+
+      function generateCaptcha() {
+        const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+        currentCaptcha = Array.from({ length: 6 }, () => chars[Math.floor(Math.random() * chars.length)]).join('');
+        document.getElementById("captchaText").innerText = currentCaptcha;
+      }
+
+      function validateCaptcha(input) {
+        return input.toUpperCase() === currentCaptcha;
+      }
+
+      generateCaptcha(); // khởi tạo ban đầu
+      // Đảm bảo nút gửi luôn rõ ràng
+      const submitBtn = document.querySelector('button[type=\"submit\"]');
+      if (submitBtn) {
+        submitBtn.classList.add('text-white');
+        submitBtn.style.opacity = '1';
+        submitBtn.style.color = '#fff';
+      }
+
+      const sheetURL = 'https://script.google.com/macros/s/AKfycbz7vo15IXd8Adylt71fZShmBk3gujg1HIiwuNpn5XMvWeTv_FFCrJmVAE0FaLSHGQ3m/exec';
+
+      function showError(input, message) {
+        let error = input.nextElementSibling;
+        if (!error || !error.classList.contains('error')) {
+          error = document.createElement('p');
+          error.className = 'text-red-500 text-sm mt-1 error';
+          input.parentNode.appendChild(error);
+        }
+        error.innerText = message;
+      }
+
+      function clearErrors() {
+        document.querySelectorAll('.error').forEach(el => el.remove());
+      }
+
+      function isValidEmail(email) {
+        return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      }
+
+
+      const form = document.getElementById("infoForm");
+      console.log(form);
+
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        clearErrors();
+
+        const name = this.querySelector('input[placeholder="Họ Tên"]');
+        const address = this.querySelector('input[placeholder="Địa chỉ"]');
+        const phone = this.querySelector('input[placeholder="Số điện thoại"]');
+        const email = this.querySelector('input[placeholder="Email"]');
+        const message = this.querySelector('textarea');
+        const captchaInput = document.getElementById("captchaInput");
+
+        let isValid = true;
+
+        if (!name.value.trim()) { showError(name, 'Họ tên không được bỏ trống'); isValid = false; }
+        if (!address.value.trim()) { showError(address, 'Địa chỉ không được bỏ trống'); isValid = false; }
+        if (!phone.value.trim()) { showError(phone, 'Số điện thoại không được bỏ trống'); isValid = false; }
+        if (email.value.trim() && !isValidEmail(email.value)) {
+          showError(email, 'Email không hợp lệ'); isValid = false;
+        }
+        if (!validateCaptcha(captchaInput.value)) {
+          showError(captchaInput, 'Mã xác nhận không đúng');
+          generateCaptcha();
+          isValid = false;
+        }
+        if (!isValid) return;
+
+        try {
+
+          // Bước 2: gửi thông tin
+          const res = await fetch(sheetURL, {
+            method: 'POST',
+            body: JSON.stringify({
+              name: name.value,
+              address: address.value,
+              phone: phone.value,
+              email: email.value,
+              message: message.value,
+            }),
+            headers: {
+              "Content-Type": "application/x-www-form-urlencoded",
+            },
+          });
+
+          const data = await res.json();
+          alert(data.message || "Gửi thành công!");
+          form.reset();
+          if (data.status === 'error') {
+            alert(data.message);
+            return;
+          }
+
+          if (data.status === 'duplicate') {
+            alert(data.message);
+            return;
+          }
+          // Lưu thời gian gửi để giới hạn 1h
+          localStorage.setItem("lastSubmit", Date.now().toString());
+        } catch (err) {
+          console.error(err);
+          alert("Đã xảy ra lỗi, vui lòng thử lại sau.");
         }
       });
     });
