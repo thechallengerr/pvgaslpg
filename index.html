@@ -44,7 +44,7 @@
       </div>
       <!-- Giá gas -->
       <div id="gas-display"
-        class="flex-1 w-full grid grid-cols-1 lg:grid-cols-3 gap-2 text-white font-medium text-md text-center lg:text-left mt-1 lg:mt-0 whitespace-nowrap overflow-x-auto transition-all duration-500">
+        class="flex-1 w-full lg:w-2/3 grid grid-cols-1 lg:grid-cols-3 gap-0.5 text-white font-medium text-md text-center lg:text-left mt-1 lg:mt-0 whitespace-nowrap overflow-x-auto transition-all duration-500">
         <!-- Nội dung động -->
       </div>
     </div>
@@ -60,7 +60,9 @@
       </div>
     </div>
     <div class="mt-2 sm:mt-0 hidden md:block">
-      <img src="./images/phone.jpg" alt="0979389268" class="h-20 ">
+      <a href="tel:0979389268">
+        <img src="./images/phone.jpg" alt="0979389268" class="h-20 cursor-pointer">
+      </a>
     </div>
   </div>
 
@@ -71,24 +73,53 @@
         <div class="hidden md:flex gap-6 items-center uppercase">
           <a href="#" class="font-semibold :text-gray-200">Trang chủ</a>
           <a href="#about" class="font-semibold :text-gray-200">Giới thiệu</a>
-          <a href="#projects" class="font-semibold :text-gray-200">Dự án</a>
+          <!-- <a href="#projects" class="font-semibold :text-gray-200">Dự án</a> -->
           <a href="#news" class="font-semibold :text-gray-200">Tin tức</a>
-          <a href="#network" class="font-semibold :text-gray-200">Mạng lưới hoạt động</a>
-          <a href="#products" class="font-semibold :text-gray-200">Sản phẩm - Dịch vụ</a>
+          <!-- <a href="#network" class="font-semibold :text-gray-200">Mạng lưới hoạt động</a> -->
 
+          <div class="relative group">
+            <button class="hover:text-gray-200 focus:outline-none ">
+              <a href="#products" class="font-semibold :text-gray-200 uppercase">Sản phẩm - Dịch vụ</a>
+              <i class="fa fa-caret-down"></i>
+            </button>
+            <div
+              class="absolute left-0 top-full hidden group-hover:block bg-[#2b398b] text-white py-2 w-64 rounded shadow-lg uppercase z-50">
+              <a href="#" class="block px-4 py-2 hover:bg-gray-100">LPG bình 45kg</a>
+              <a href="#" class="block px-4 py-2 hover:bg-gray-100">LPG bình 12kg</a>
+              <a href="#" class="block px-4 py-2 hover:bg-gray-100">Gas bồn</a>
+              <a href="#" class="block px-4 py-2 hover:bg-gray-100">Thi công hệ thống gas công nghiệp</a>
+              <a href="#" class="block px-4 py-2 hover:bg-gray-100">Thi công hệ thống gas bồn</a>
+            </div>
+          </div>
+          <!-- Dropdown: Mạng lưới hoạt động -->
+          <div class="relative group">
+            <button class="hover:text-gray-200 focus:outline-none ">
+              <span class="uppercase font-semibold">Mạng lưới hoạt động</span>
+              <i class="fa fa-caret-down"></i>
+            </button>
+            <div
+              class="absolute left-0 top-full hidden group-hover:block bg-[#2b398b] text-white py-2 w-64 rounded shadow-lg uppercase z-50">
+              <a href="#" class="block px-4 py-2 hover:bg-gray-100">Hệ thống chi nhánh</a>
+              <a href="#" class="block px-4 py-2 hover:bg-gray-100">Hệ thống trạm chiết nạp</a>
+              <a href="#" class="block px-4 py-2 hover:bg-gray-100">Hệ thống kho chứa</a>
+              <a href="#" class="block px-4 py-2 hover:bg-gray-100">Hệ thống trung tâm sơn sửa và kiểm định bình gas</a>
+            </div>
+          </div>
           <!-- Dropdown -->
           <div class="relative group">
             <button class="hover:text-gray-200 focus:outline-none "><span class="uppercase font-semibold">Về chúng tôi
               </span><i class="fa fa-caret-down"></i></button>
             <div
-              class="absolute hidden group-hover:block bg-[#2b398b] text-white mt-2 py-2 w-48 rounded shadow-lg uppercase">
+              class="absolute left-0 top-full hidden group-hover:block bg-[#2b398b] text-white py-2 w-48 rounded shadow-lg uppercase">
               <a href="#" class="block px-4 py-2 hover:bg-gray-100">Liên hệ</a>
               <a href="#" class="block px-4 py-2 hover:bg-gray-100">Lịch sử hình thành</a>
             </div>
           </div>
+
+
         </div>
         <!-- Language Switcher (Flag icon) -->
-        <div class="md:flex items-center space-x-2 hidden ">
+        <!-- <div class="md:flex items-center space-x-2 hidden ">
 
           <a href="#" class="block py-1 hover:bg-gray-100"><img src="./images/vn.png" class="h-7 inline">
           </a>
@@ -99,7 +130,7 @@
           <a href="#" class="block py-1 hover:bg-gray-100"><img src="./images/jp.png" class="h-7 inline">
           </a>
 
-        </div>
+        </div> -->
 
         <!-- Menu toggle button (RIGHT aligned) -->
         <button id="menuBtn" class="text-white text-2xl md:hidden m-3 text-right">
@@ -199,10 +230,10 @@
     </div>
 
     <!-- The Tour Section -->
-    <section class="bg-[#2b398b] text-white py-16" id="tour">
+    <section class="bg-[#2b398b] text-white py-16" id="products">
       <div class="max-w-6xl mx-auto px-4 text-center">
-        <p class="text-3xl uppercase font-bold mb-2">Dịch vụ và giải pháp gas công nghiệp</p>
-        <p class="italic text-white/80 mb-8">Chúng tôi đem đến dịch vụ tốt nhất</p>
+        <p class="text-3xl uppercase font-bold mb-2">Sản phẩm và dịch vụ</p>
+        <p class="italic text-white/80 mb-8">Chúng tôi đem đến sản phẩm chất lượng và dịch vụ tốt nhất</p>
 
         <div class="grid grid-cols-1 sm:grid-cols-3  gap-8">
           <!-- Project Card 1 -->
@@ -435,7 +466,7 @@
       const res = await fetch('./assets/data/gasprice.json');
       gasData = await res.json();
       showNext();
-      setInterval(showNext, 3000);
+      setInterval(showNext, 4500);
     }
 
     function showNext() {
