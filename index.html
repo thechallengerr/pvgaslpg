@@ -75,13 +75,13 @@
 
   <!-- Navbar -->
   <nav class="sticky top-0 z-50 bg-[#2b398b] text-white shadow">
-    <div class=" mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-14">
-        <div class="hidden md:flex gap-6 items-center uppercase">
-          <a href="#" class="font-semibold :text-gray-200">Trang chủ</a>
-          <a href="#about" class="font-semibold :text-gray-200">Giới thiệu</a>
+        <div class="hidden md:flex gap-6 items-center uppercase justify-center w-full">
+          <a href="#" class="font-semibold :text-gray-200 text-center">Trang chủ</a>
+          <!-- <a href="#about" class="font-semibold :text-gray-200">Giới thiệu</a> -->
           <!-- <a href="#projects" class="font-semibold :text-gray-200">Dự án</a> -->
-          <a href="#news" class="font-semibold :text-gray-200">Tin tức</a>
+
           <!-- <a href="#network" class="font-semibold :text-gray-200">Mạng lưới hoạt động</a> -->
 
           <div class="relative group">
@@ -101,28 +101,40 @@
           <!-- Dropdown: Mạng lưới hoạt động -->
           <div class="relative group">
             <button class="hover:text-gray-200 focus:outline-none ">
-              <span class="uppercase font-semibold">Mạng lưới hoạt động</span>
+              <a href="#network" class="uppercase font-semibold">Mạng lưới hoạt động</a>
               <i class="fa fa-caret-down"></i>
             </button>
             <div
               class="absolute left-0 top-full hidden group-hover:block bg-[#2b398b] text-white py-2 w-64 rounded shadow-lg uppercase z-50">
-              <a href="#" class="block px-4 py-2 hover:bg-gray-100">Hệ thống chi nhánh</a>
-              <a href="#" class="block px-4 py-2 hover:bg-gray-100">Hệ thống trạm chiết nạp</a>
-              <a href="#" class="block px-4 py-2 hover:bg-gray-100">Hệ thống kho chứa</a>
-              <a href="#" class="block px-4 py-2 hover:bg-gray-100">Hệ thống trung tâm sơn sửa và kiểm định bình gas</a>
+              <a href="/mang-luoi-hoat-dong/he-thong-chi-nhanh.html" class="block px-4 py-2 hover:bg-gray-100">Hệ thống
+                chi nhánh</a>
+              <a href="/mang-luoi-hoat-dong/he-thong-tram-chiet-nap.html" class="block px-4 py-2 hover:bg-gray-100">Hệ
+                thống
+                trạm chiết nạp</a>
+              <a href="/mang-luoi-hoat-dong/he-thong-kho-chua.html" class="block px-4 py-2 hover:bg-gray-100">Hệ thống
+                kho chứa</a>
+              <a href="/mang-luoi-hoat-dong/he-thong-tt-son-sua-kiem-dinh.html"
+                class="block px-4 py-2 hover:bg-gray-100">Hệ thống
+                trung tâm sơn sửa và kiểm định bình gas</a>
             </div>
           </div>
+
           <!-- Dropdown -->
           <div class="relative group">
             <button class="hover:text-gray-200 focus:outline-none "><span class="uppercase font-semibold">Về chúng tôi
               </span><i class="fa fa-caret-down"></i></button>
             <div
               class="absolute left-0 top-full hidden group-hover:block bg-[#2b398b] text-white py-2 w-48 rounded shadow-lg uppercase">
-              <a href="#" class="block px-4 py-2 hover:bg-gray-100">Liên hệ</a>
-              <a href="#" class="block px-4 py-2 hover:bg-gray-100">Lịch sử hình thành</a>
+              <a href="/ve-chung-toi/gioi-thieu-chung.html" class="block px-4 py-2 hover:bg-gray-100">Giới thiệu
+                chung</a>
+              <a href="/ve-chung-toi/hinh-thanh-va-phat-trien.html" class="block px-4 py-2 hover:bg-gray-100">Lịch sử
+                hình thành</a>
+              <a href="/ve-chung-toi/hinh-thanh-va-phat-trien.html" class="block px-4 py-2 hover:bg-gray-100">Tầm nhìn
+                và sứ mệnh</a>
+              <a href="/ve-chung-toi/lien-he.html" class="block px-4 py-2 hover:bg-gray-100">Liên hệ</a>
             </div>
           </div>
-
+          <a href="#contact" class="font-semibold :text-gray-200">Liên hệ</a>
 
         </div>
         <!-- Language Switcher (Flag icon) -->
@@ -212,7 +224,7 @@
         tại Việt Nam. Sản phẩm mang thương hiệu PETROVIETNAM GAS được người tiêu dùng trên toàn quốc tin tưởng lựa chọn
         và đánh giá cao về uy tín và chất lượng gas trong suốt 20 năm qua. PV GAS LPG là doanh nghiệp duy nhất kinh
         doanh sản phẩm mang thương hiệu PETROVIETNAM GAS trên toàn quốc. Hiện nay, Công ty đang chiếm lĩnh thị phần lớn
-        nhất tại khu vực phía Bắc và là một trong ba đơn vị có thị phần lớn nhất cả nước
+        nhất tại khu vực phía Bắc và là một trong ba đơn vị có thị phần lớn nhất cả nước.
       </p>
 
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-8">
@@ -245,6 +257,41 @@
         <!-- Swiper -->
         <div class="swiper productsSwiper">
           <div class="swiper-wrapper">
+            <!-- Project Card 4 -->
+            <div class="swiper-slide h-full">
+              <div class="bg-white text-black rounded-lg shadow overflow-hidden h-full flex flex-col min-h-[420px]">
+                <img src="../images/dichvu_3.jpg" alt="Dịch vụ 4" class="w-full h-48 object-cover">
+                <div class="p-6 flex-1 flex flex-col">
+                  <p class="font-bold text-lg mb-1">LPG bình 12kg</p>
+                  <p class="mb-4 text-sm">Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+                  <div class="flex justify-center mt-auto">
+                    <button
+                      class="bg-[#2b398b] text-white text-center overflow-hidden no-underline cursor-pointer whitespace-nowrap px-4 py-2 rounded hover:bg-blue-700 transition"
+                      onclick="document.getElementById('ticketMdal').style.display='block'">
+                      Xem chi tiết
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project Card 5 -->
+            <div class="swiper-slide h-full">
+              <div class="bg-white text-black rounded-lg shadow overflow-hidden h-full flex flex-col min-h-[420px]">
+                <img src="../images/dichvu_4.jpg" alt="Dịch vụ 5" class="w-full h-48 object-cover">
+                <div class="p-6 flex-1 flex flex-col">
+                  <p class="font-bold text-lg mb-1">LPG bình 45kg</p>
+                  <p class="mb-4 text-sm">Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+                  <div class="flex justify-center mt-auto">
+                    <button
+                      class="bg-[#2b398b] text-white text-center overflow-hidden no-underline cursor-pointer whitespace-nowrap px-4 py-2 rounded hover:bg-blue-700 transition"
+                      onclick="document.getElementById('ticketMdal').style.display='block'">
+                      Xem chi tiết
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
             <!-- Project Card 1 -->
             <div class="swiper-slide h-full">
               <div class="bg-white text-black rounded-lg shadow overflow-hidden h-full flex flex-col min-h-[420px]">
@@ -299,41 +346,7 @@
               </div>
             </div>
 
-            <!-- Project Card 4 -->
-            <div class="swiper-slide h-full">
-              <div class="bg-white text-black rounded-lg shadow overflow-hidden h-full flex flex-col min-h-[420px]">
-                <img src="../images/dichvu_3.jpg" alt="Dịch vụ 4" class="w-full h-48 object-cover">
-                <div class="p-6 flex-1 flex flex-col">
-                  <p class="font-bold text-lg mb-1">LPG bình 12kg</p>
-                  <p class="mb-4 text-sm">Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
-                  <div class="flex justify-center mt-auto">
-                    <button
-                      class="bg-[#2b398b] text-white text-center overflow-hidden no-underline cursor-pointer whitespace-nowrap px-4 py-2 rounded hover:bg-blue-700 transition"
-                      onclick="document.getElementById('ticketMdal').style.display='block'">
-                      Xem chi tiết
-                    </button>
-                  </div>
-                </div>
-              </div>
-            </div>
 
-            <!-- Project Card 5 -->
-            <div class="swiper-slide h-full">
-              <div class="bg-white text-black rounded-lg shadow overflow-hidden h-full flex flex-col min-h-[420px]">
-                <img src="../images/dichvu_4.jpg" alt="Dịch vụ 5" class="w-full h-48 object-cover">
-                <div class="p-6 flex-1 flex flex-col">
-                  <p class="font-bold text-lg mb-1">LPG bình 45kg</p>
-                  <p class="mb-4 text-sm">Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
-                  <div class="flex justify-center mt-auto">
-                    <button
-                      class="bg-[#2b398b] text-white text-center overflow-hidden no-underline cursor-pointer whitespace-nowrap px-4 py-2 rounded hover:bg-blue-700 transition"
-                      onclick="document.getElementById('ticketMdal').style.display='block'">
-                      Xem chi tiết
-                    </button>
-                  </div>
-                </div>
-              </div>
-            </div>
           </div>
 
           <!-- Add Navigation -->
@@ -484,55 +497,59 @@
         <div class="flex-1 flex flex-col justify-center">
           <p class="text-xl font-semibold mb-2 text-black">Hệ thống chi nhánh</p>
           <div class="overflow-x-auto">
-            <table class="min-w-full border border-gray-300 text-sm">
+            <table class="min-w-full border border-gray-300 border-collapse text-sm">
               <thead class="bg-[#2b398b] text-white">
                 <tr>
-                  <th class="px-3 py-2">Các khu vực</th>
-                  <th class="px-3 py-2">Địa chỉ</th>
-                  <th class="px-3 py-2">Số điện thoại</th>
+                  <th class="px-3 py-2 border border-gray-300">Các khu vực</th>
+                  <th class="px-3 py-2 border border-gray-300">Địa chỉ</th>
+                  <th class="px-3 py-2 border border-gray-300">Số điện thoại</th>
                 </tr>
               </thead>
               <tbody>
                 <tr class="even:bg-blue-50">
-                  <td class="px-3 py-2 font-semibold">PV GAS LPG Hải Phòng</td>
-                  <td class="px-3 py-2">Số 378 Đường Hùng Vương, Q. Hồng Bàng, Tp. Hải Phòng</td>
-                  <td class="px-3 py-2">022 5379 8615</td>
+                  <td class="px-3 py-2 border border-gray-300 font-semibold">PV GAS LPG Hải Phòng</td>
+                  <td class="px-3 py-2 border border-gray-300">Số 378 Đường Hùng Vương, Q. Hồng Bàng, Tp. Hải Phòng</td>
+                  <td class="px-3 py-2 border border-gray-300">022 5379 8615</td>
                 </tr>
                 <tr class="even:bg-blue-50">
-                  <td class="px-3 py-2 font-semibold">PV GAS LPG Miền Bắc</td>
-                  <td class="px-3 py-2">Tầng 11, Tòa nhà Viện Dầu Khí, 167 Trung Kính, P Yên Hoà, Q Cầu Giấy, Tp Hà Nội
+                  <td class="px-3 py-2 border border-gray-300 font-semibold">PV GAS LPG Miền Bắc</td>
+                  <td class="px-3 py-2 border border-gray-300">Tầng 11, Tòa nhà Viện Dầu Khí, 167 Trung Kính, P Yên Hoà,
+                    Q Cầu Giấy, Tp Hà Nội
                   </td>
-                  <td class="px-3 py-2">024 3766 7759</td>
+                  <td class="px-3 py-2 border border-gray-300">024 3766 7759</td>
                 </tr>
                 <tr class="even:bg-blue-50">
-                  <td class="px-3 py-2 font-semibold">PV GAS LPG Tây Bắc</td>
-                  <td class="px-3 py-2">Cụm CN Lâm Thao, xã Phùng Nguyên, Huyện Lâm Thao, Tỉnh Phú Thọ</td>
-                  <td class="px-3 py-2">021 0381 8436</td>
+                  <td class="px-3 py-2 border border-gray-300 font-semibold">PV GAS LPG Tây Bắc</td>
+                  <td class="px-3 py-2 border border-gray-300">Cụm CN Lâm Thao, xã Phùng Nguyên, Huyện Lâm Thao, Tỉnh
+                    Phú Thọ</td>
+                  <td class="px-3 py-2 border border-gray-300">021 0381 8436</td>
                 </tr>
                 <tr class="even:bg-blue-50">
-                  <td class="px-3 py-2 font-semibold">PV GAS LPG Thái Nguyên</td>
-                  <td class="px-3 py-2">Cụm CN số 5, P Tân Thành, TP Thái Nguyên</td>
-                  <td class="px-3 py-2">020 8373 4555</td>
+                  <td class="px-3 py-2 border border-gray-300 font-semibold">PV GAS LPG Thái Nguyên</td>
+                  <td class="px-3 py-2 border border-gray-300">Cụm CN số 5, P Tân Thành, TP Thái Nguyên</td>
+                  <td class="px-3 py-2 border border-gray-300">020 8373 4555</td>
                 </tr>
                 <tr class="even:bg-blue-50">
-                  <td class="px-3 py-2 font-semibold">PV GAS LPG Hoà Bình</td>
-                  <td class="px-3 py-2">Tổ 8, P Thái Bình, TP Hoà Bình, Tỉnh Hoà Bình</td>
-                  <td class="px-3 py-2">021 8385 3333</td>
+                  <td class="px-3 py-2 border border-gray-300 font-semibold">PV GAS LPG Hoà Bình</td>
+                  <td class="px-3 py-2 border border-gray-300">Tổ 8, P Thái Bình, TP Hoà Bình, Tỉnh Hoà Bình</td>
+                  <td class="px-3 py-2 border border-gray-300">021 8385 3333</td>
                 </tr>
                 <tr class="even:bg-blue-50">
-                  <td class="px-3 py-2 font-semibold">PV GAS LPG Bắc Giang</td>
-                  <td class="px-3 py-2">Lô E19 đường Trần Quang Khải, P Thọ Xương, TP Bắc Giang, Tỉnh Bắc Giang</td>
-                  <td class="px-3 py-2">020 4353 5566</td>
+                  <td class="px-3 py-2 border border-gray-300 font-semibold">PV GAS LPG Bắc Giang</td>
+                  <td class="px-3 py-2 border border-gray-300">Lô E19 đường Trần Quang Khải, P Thọ Xương, TP Bắc Giang,
+                    Tỉnh Bắc Giang</td>
+                  <td class="px-3 py-2 border border-gray-300">020 4353 5566</td>
                 </tr>
                 <tr class="even:bg-blue-50">
-                  <td class="px-3 py-2 font-semibold">PV GAS LPG Duyên Hải</td>
-                  <td class="px-3 py-2">G6, đường D4, KCN Hoà Xá, P Mỹ Xá, TP Nam Định</td>
-                  <td class="px-3 py-2">022 8386 8669</td>
+                  <td class="px-3 py-2 border border-gray-300 font-semibold">PV GAS LPG Duyên Hải</td>
+                  <td class="px-3 py-2 border border-gray-300">G6, đường D4, KCN Hoà Xá, P Mỹ Xá, TP Nam Định</td>
+                  <td class="px-3 py-2 border border-gray-300">022 8386 8669</td>
                 </tr>
                 <tr class="even:bg-blue-50">
-                  <td class="px-3 py-2 font-semibold">PV GAS LPG Quảng Ninh</td>
-                  <td class="px-3 py-2">Số nhà 188, đường Trần Phú, tổ 15, P Cẩm Thành, TP Cẩm Phả, tỉnh Quảng Ninh</td>
-                  <td class="px-3 py-2">020 3393 8818</td>
+                  <td class="px-3 py-2 border border-gray-300 font-semibold">PV GAS LPG Quảng Ninh</td>
+                  <td class="px-3 py-2 border border-gray-300">Số nhà 188, đường Trần Phú, tổ 15, P Cẩm Thành, TP Cẩm
+                    Phả, tỉnh Quảng Ninh</td>
+                  <td class="px-3 py-2 border border-gray-300">020 3393 8818</td>
                 </tr>
               </tbody>
             </table>
@@ -581,7 +598,8 @@
 
     <div class="text-white px-2 lg:px-[64px] w-full py-4 flex flex-col items-center justify-center">
       <div>
-        <p class="text-md"><i class="fa fa-copyright"></i> CÔNG TY CỔ PHẦN KINH DOANH LPG VIỆT NAM</a></p>
+        <p class="text-md"><i class="fa fa-copyright"></i> CÔNG TY CỔ PHẦN KINH DOANH LPG VIỆT NAM - CHI NHÁNH MIỀN
+          BẮC</a></p>
       </div>
       <p class="text-md">Địa chỉ: Tầng 11 - Tòa nhà Viện Dầu Khí Việt Nam, Số 167 Trung Kính
         , Phường Yên Hòa, Quận Cầu Giấy, TP. Hà Nội</p>
@@ -596,390 +614,8 @@
 
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 
-  <script>
-    // document.addEventListener("DOMContentLoaded", function () {
-    // display gas price top of the page
-    const display = document.getElementById('gas-display');
-    let gasData = [];
-    let index = 0;
-
-    async function loadGasPrices() {
-      const res = await fetch('./assets/data/gasprice.json');
-      gasData = await res.json();
-      showNext();
-      setInterval(showNext, 4500);
-    }
-
-    function showNext() {
-      if (!gasData.length) return;
-
-      const item = gasData[index % gasData.length];
-      display.classList.remove('opacity-100', 'translate-y-0');
-      display.classList.add('opacity-0', 'translate-y-full');
-
-      setTimeout(() => {
-        if (window.innerWidth < 1024) { // mobile/tablet
-          display.innerHTML = `<div><b>${item.area}</b> - Bình 12kg: <b>${item.price12}</b> - Bình 45kg: <b>${item.price45}</b></div>`;
-        } else { // desktop
-          display.innerHTML = `
-            <div><b>${item.area}</b></div>
-            <div>Bình 12kg: <b>${item.price12}</b></div>
-            <div>Bình 45kg: <b>${item.price45}</b></div>
-          `;
-        }
-        display.classList.remove('opacity-0', 'translate-y-full');
-        display.classList.add('opacity-100', 'translate-y-0');
-      }, 200);
-
-      index++;
-    }
-
-    loadGasPrices();
-
-    // Handle mobile menu
-    const menuBtn = document.getElementById('menuBtn');
-    const closeMenuBtn = document.getElementById('closeMenuBtn');
-    const mobileMenu = document.getElementById('mobileMenu');
-    console.log(mobileMenu.classList);
-
-
-    if (menuBtn && closeMenuBtn && mobileMenu) {
-      menuBtn.addEventListener('click', () => {
-        mobileMenu.classList.remove('translate-x-full');
-      });
-
-      closeMenuBtn.addEventListener('click', () => {
-        mobileMenu.classList.add('translate-x-full');
-      });
-    } else {
-      console.error("❌ Một hoặc nhiều phần tử không tồn tại.");
-    }
-
-    const swiper = new Swiper(".myBannerSwiper", {
-      loop: true,
-      autoplay: {
-        delay: 3000,
-        disableOnInteraction: false,
-      },
-      pagination: {
-        el: ".banner-swiper-pagination",
-        clickable: true,
-      },
-      navigation: {
-        nextEl: ".banner-swiper-button-next",
-        prevEl: ".banner-swiper-button-prev",
-      },
-    });
-
-
-    // When the user clicks anywhere outside of the modal, close it
-    var modal = document.getElementById('ticketModal');
-    window.onclick = function (event) {
-      if (event.target == modal) {
-        modal.style.display = "none";
-      }
-    }
-
-    // Captcha
-    let currentCaptcha = '';
-
-    function generateCaptcha() {
-      const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
-      currentCaptcha = Array.from({ length: 6 }, () => chars[Math.floor(Math.random() * chars.length)]).join('');
-      document.getElementById("captchaText").innerText = currentCaptcha;
-    }
-
-    function validateCaptcha(input) {
-      return input.toUpperCase() === currentCaptcha;
-    }
-
-    generateCaptcha(); // khởi tạo ban đầu
-
-    // Scroll Top
-    const backToTopBtn = document.getElementById("backToTopBtn");
-
-    window.addEventListener("scroll", () => {
-      if (window.scrollY > 300) {
-        backToTopBtn.classList.remove("hidden");
-      } else {
-        backToTopBtn.classList.add("hidden");
-      }
-    });
-
-    backToTopBtn.addEventListener("click", () => {
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    })
-
-    // Initialize Products Swiper
-    const productsSwiper = new Swiper(".productsSwiper", {
-      slidesPerView: 1,
-      spaceBetween: 30,
-      loop: true,
-      navigation: {
-        nextEl: ".products-swiper-button-next",
-        prevEl: ".products-swiper-button-prev",
-      },
-      breakpoints: {
-        640: {
-          slidesPerView: 2,
-        },
-        1024: {
-          slidesPerView: 3,
-        },
-      },
-    });
-
-    // Tabs logic for network section
-    document.addEventListener('DOMContentLoaded', function () {
-      const tabData = {
-        branches: {
-          title: 'Hệ thống đơn vị trực thuộc',
-          desc: 'Các đơn vị trực thuộc PV GAS LPG - khu vực miền Bắc',
-          addresses: [
-            'Chi nhánh 1: Địa chỉ dummy 1',
-            'Chi nhánh 2: Địa chỉ dummy 2',
-            'Chi nhánh 3: Địa chỉ dummy 3',
-            'Chi nhánh 4: Địa chỉ dummy 4',
-            'Chi nhánh 5: Địa chỉ dummy 5',
-            'Chi nhánh 6: Địa chỉ dummy 6',
-          ],
-        },
-        stations: {
-          title: 'Hệ thống trạm chiết nạp',
-          desc: 'Suspendisse potenti. Etiam ac mauris lectus. Integer euismod, urna eu tincidunt consectetur.',
-          addresses: [
-            'Trạm 1: Địa chỉ dummy 1',
-            'Trạm 2: Địa chỉ dummy 2',
-            'Trạm 3: Địa chỉ dummy 3',
-            'Trạm 4: Địa chỉ dummy 4',
-            'Trạm 5: Địa chỉ dummy 5',
-          ],
-        },
-        warehouses: {
-          title: 'Hệ thống kho chứa',
-          desc: 'Curabitur non nulla sit amet nisl tempus convallis quis ac lectus. Nulla porttitor accumsan tincidunt.',
-          addresses: [
-            'Kho 1: Địa chỉ dummy 1',
-            'Kho 2: Địa chỉ dummy 2',
-            'Kho 3: Địa chỉ dummy 3',
-            'Kho 4: Địa chỉ dummy 4',
-            'Kho 5: Địa chỉ dummy 5',
-          ],
-        },
-        centers: {
-          title: 'Hệ thống TT Sơn sửa & Kiểm định',
-          desc: 'Vestibulum ac diam sit amet quam vehicula elementum sed sit amet dui. Proin eget tortor risus.',
-          addresses: [
-            'TT 1: Địa chỉ dummy 1',
-            'TT 2: Địa chỉ dummy 2',
-            'TT 3: Địa chỉ dummy 3',
-            'TT 4: Địa chỉ dummy 4',
-            'TT 5: Địa chỉ dummy 5',
-          ],
-        },
-      };
-      const tabBtns = document.querySelectorAll('.network-tab');
-      const tabContents = document.getElementById('networkTabContents');
-      function renderTab(tab) {
-        const data = tabData[tab];
-        if (tab === 'branches') {
-          tabContents.innerHTML = `
-            <div class="flex-1 flex flex-col justify-center">
-              <p class="text-xl font-bold mb-2 text-black">Hệ thống chi nhánh</p>
-              <div class="overflow-x-auto">
-                <table class="min-w-full border border-gray-300 text-sm">
-                  <thead class="bg-[#2b398b] text-white">
-                    <tr>
-                      <th class="px-3 py-2">Các khu vực</th>
-                      <th class="px-3 py-2">Địa chỉ</th>
-                      <th class="px-3 py-2">Số điện thoại</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr class="even:bg-blue-50">
-                      <td class="px-3 py-2 font-semibold">PV GAS LPG Hải Phòng</td>
-                      <td class="px-3 py-2">Số 378 Đường Hùng Vương, Q. Hồng Bàng, Tp. Hải Phòng</td>
-                      <td class="px-3 py-2">022 5379 8615</td>
-                    </tr>
-                    <tr class="even:bg-blue-50">
-                      <td class="px-3 py-2 font-semibold">PV GAS LPG Miền Bắc</td>
-                      <td class="px-3 py-2">Tầng 11, Tòa nhà Viện Dầu Khí, 167 Trung Kính, P Yên Hoà, Q Cầu Giấy, Tp Hà Nội</td>
-                      <td class="px-3 py-2">024 3766 7759</td>
-                    </tr>
-                    <tr class="even:bg-blue-50">
-                      <td class="px-3 py-2 font-semibold">PV GAS LPG Tây Bắc</td>
-                      <td class="px-3 py-2">Cụm CN Lâm Thao, xã Phùng Nguyên, Huyện Lâm Thao, Tỉnh Phú Thọ</td>
-                      <td class="px-3 py-2">021 0381 8436</td>
-                    </tr>
-                    <tr class="even:bg-blue-50">
-                      <td class="px-3 py-2 font-semibold">PV GAS LPG Thái Nguyên</td>
-                      <td class="px-3 py-2">Cụm CN số 5, P Tân Thành, TP Thái Nguyên</td>
-                      <td class="px-3 py-2">020 8373 4555</td>
-                    </tr>
-                    <tr class="even:bg-blue-50">
-                      <td class="px-3 py-2 font-semibold">PV GAS LPG Hoà Bình</td>
-                      <td class="px-3 py-2">Tổ 8, P Thái Bình, TP Hoà Bình, Tỉnh Hoà Bình</td>
-                      <td class="px-3 py-2">021 8385 3333</td>
-                    </tr>
-                    <tr class="even:bg-blue-50">
-                      <td class="px-3 py-2 font-semibold">PV GAS LPG Bắc Giang</td>
-                      <td class="px-3 py-2">Lô E19 đường Trần Quang Khải, P Thọ Xương, TP Bắc Giang, Tỉnh Bắc Giang</td>
-                      <td class="px-3 py-2">020 4353 5566</td>
-                    </tr>
-                    <tr class="even:bg-blue-50">
-                      <td class="px-3 py-2 font-semibold">PV GAS LPG Duyên Hải</td>
-                      <td class="px-3 py-2">G6, đường D4, KCN Hoà Xá, P Mỹ Xá, TP Nam Định</td>
-                      <td class="px-3 py-2">022 8386 8669</td>
-                    </tr>
-                    <tr class="even:bg-blue-50">
-                      <td class="px-3 py-2 font-semibold">PV GAS LPG Quảng Ninh</td>
-                      <td class="px-3 py-2">Số nhà 188, đường Trần Phú, tổ 15, P Cẩm Thành, TP Cẩm Phả, tỉnh Quảng Ninh</td>
-                      <td class="px-3 py-2">020 3393 8818</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          `;
-        } else if (tab === 'stations') {
-          tabContents.innerHTML = `
-            <div class="flex-1 flex flex-col justify-center">
-              <p class="text-xl font-bold mb-2 text-black">Hệ thống trạm chiết nạp</p>
-              <div class="overflow-x-auto">
-                <table class="min-w-full border border-gray-300 text-sm">
-                  <thead class="bg-[#2b398b] text-white">
-                    <tr>
-                      <th class="px-3 py-2">Khu vực</th>
-                      <th class="px-3 py-2">Trạm chiết nạp</th>
-                      <th class="px-3 py-2">Địa điểm</th>
-                      <th class="px-3 py-2">Công suất (tấn/tháng)</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr class="even:bg-blue-50">
-                      <td class="px-3 py-2 font-semibold">Tây Bắc</td>
-                      <td class="px-3 py-2">Trạm chiết nạp LPG Phú Thọ</td>
-                      <td class="px-3 py-2">Cụm CN Lâm Thao, xã Phùng Nguyên, Huyện Lâm Thao, Tỉnh Phú Thọ</td>
-                      <td class="px-3 py-2">600</td>
-                    </tr>
-                    <tr class="even:bg-blue-50">
-                      <td class="px-3 py-2 font-semibold">Tây Bắc</td>
-                      <td class="px-3 py-2">Trạm chiết nạp LPG Thái Nguyên</td>
-                      <td class="px-3 py-2">Cụm CN số 5, khu trung tâm số 7, Phường Tân Thành, TP Thái Nguyên</td>
-                      <td class="px-3 py-2">570</td>
-                    </tr>
-                    <tr class="even:bg-blue-50">
-                      <td class="px-3 py-2 font-semibold">Đông Bắc</td>
-                      <td class="px-3 py-2">Trạm chiết nạp LPG Hải Phòng</td>
-                      <td class="px-3 py-2">Số 378 đường Hùng Vương, P Hùng Vương, Q Hồng Bàng, TP Hải Phòng</td>
-                      <td class="px-3 py-2">500</td>
-                    </tr>
-                    <tr class="even:bg-blue-50">
-                      <td class="px-3 py-2 font-semibold">Đông Bắc</td>
-                      <td class="px-3 py-2">Trạm chiết nạp LPG Hà Nội</td>
-                      <td class="px-3 py-2">Thôn Tế Xuyên, xã Đình Xuyên, H Gia Lâm, TP Hà Nội</td>
-                      <td class="px-3 py-2">1 100</td>
-                    </tr>
-                    <tr class="even:bg-blue-50">
-                      <td class="px-3 py-2 font-semibold">Đông Bắc</td>
-                      <td class="px-3 py-2">Trạm chiết nạp LPG Nam Định</td>
-                      <td class="px-3 py-2">Xã Tân Thành, Huyện Vụ Bản, Tỉnh Nam Định</td>
-                      <td class="px-3 py-2">500</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          `;
-        } else if (tab === 'warehouses') {
-          tabContents.innerHTML = `
-            <div class="flex-1 flex flex-col justify-center">
-              <p class="text-xl font-bold mb-2 text-black">Hệ thống kho chứa</p>
-              <div class="overflow-x-auto">
-                <table class="min-w-full border border-gray-300 text-sm">
-                  <thead class="bg-[#2b398b] text-white">
-                    <tr>
-                      <th class="px-3 py-2">Khu vực</th>
-                      <th class="px-3 py-2">Tên kho</th>
-                      <th class="px-3 py-2">Địa điểm</th>
-                      <th class="px-3 py-2">Công suất nhập tàu (MT/h)</th>
-                      <th class="px-3 py-2">Sức chứa (MT)</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr class="even:bg-blue-50">
-                      <td class="px-3 py-2 font-semibold">Hải Phòng</td>
-                      <td class="px-3 py-2">Tổng kho LPG Hải Phòng</td>
-                      <td class="px-3 py-2">Số 378 đường Hùng Vương, P Hùng Vương, Q Hồng Bàng, TP Hải Phòng</td>
-                      <td class="px-3 py-2">100 - 200</td>
-                      <td class="px-3 py-2">1 100</td>
-                    </tr>
-                    <tr class="even:bg-blue-50">
-                      <td class="px-3 py-2 font-semibold">Hải Phòng</td>
-                      <td class="px-3 py-2">Tổng kho LPG Miền Bắc</td>
-                      <td class="px-3 py-2">Khu CN Đình Vũ, TP Hải Phòng</td>
-                      <td class="px-3 py-2">100 - 170</td>
-                      <td class="px-3 py-2">3 000</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          `;
-        } else if (tab === 'centers') {
-          tabContents.innerHTML = `
-            <div class="flex-1 flex flex-col justify-center">
-              <p class="text-xl font-bold mb-2 text-black">Hệ thống TT Sơn sửa & Kiểm định</p>
-              <div class="overflow-x-auto">
-                <table class="min-w-full border border-gray-300 text-sm">
-                  <thead class="bg-[#2b398b] text-white">
-                    <tr>
-                      <th class="px-3 py-2">Khu vực</th>
-                      <th class="px-3 py-2">Trung tâm sơn sửa kiểm định bình Gas</th>
-                      <th class="px-3 py-2">Địa điểm</th>
-                      <th class="px-3 py-2">Công suất (vỏ bình/tháng)</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr class="even:bg-blue-50">
-                      <td class="px-3 py-2 font-semibold">Hà Nội</td>
-                      <td class="px-3 py-2">Trung tâm sơn sửa kiểm định bình Gas Hà Nội (TQT)</td>
-                      <td class="px-3 py-2">Thôn Tế Xuyên, xã Đình Xuyên, Huyện Gia Lâm, TP Hà Nội</td>
-                      <td class="px-3 py-2">8 000 - 10 000</td>
-                    </tr>
-                    <tr class="even:bg-blue-50">
-                      <td class="px-3 py-2 font-semibold">Nam Định</td>
-                      <td class="px-3 py-2">Trung tâm sơn sửa kiểm định bình Gas Nam Định</td>
-                      <td class="px-3 py-2">Khu Công Nghiệp Hoà Xá, Tỉnh Nam Định</td>
-                      <td class="px-3 py-2">16 000</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          `;
-        }
-        tabContents.classList.add('tab-active-shadow');
-        tabContents.classList.add('fade-in');
-        setTimeout(() => tabContents.classList.remove('fade-in'), 400);
-      }
-      tabBtns.forEach(btn => {
-        btn.addEventListener('click', function () {
-          tabBtns.forEach(b => {
-            b.classList.remove('active', 'bg-[#2b398b]', 'text-white', 'shadow');
-            b.classList.add('bg-gray-200', 'text-black');
-            b.classList.remove('text-[#2b398b]');
-          });
-          this.classList.add('active');
-          this.classList.remove('bg-gray-200', 'text-black');
-          renderTab(this.dataset.tab);
-        });
-      });
-      // Khởi tạo tab đầu tiên
-      renderTab('branches');
-    });
-  </script>
   <script src="./assets/js/validation.js"></script>
+  <script src="./assets/js/main.js"></script>
 </body>
 
 </html>
