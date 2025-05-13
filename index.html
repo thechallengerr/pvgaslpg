@@ -8,7 +8,6 @@
   <!-- Logo -->
   <link rel="icon" type="image/png" href="../images/logo.png" />
   <link rel="stylesheet" href="./assets/css/main.css">
-  <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
   <!-- font -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -82,6 +81,33 @@
         right: auto !important;
       }
     }
+
+    .productsSwiper .swiper-slide {
+      display: flex !important;
+      height: auto !important;
+    }
+
+    .productsSwiper .swiper-slide>div {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      min-height: 420px;
+    }
+
+    .productsSwiper .swiper-slide img {
+      flex-shrink: 0;
+    }
+
+    .productsSwiper .swiper-slide .p-6.flex-1.flex.flex-col {
+      flex: 1 1 auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+    }
+
+    .productsSwiper .swiper-slide button {
+      margin-top: auto;
+    }
   </style>
 </head>
 
@@ -99,7 +125,7 @@
       </div>
       <!-- Giá gas -->
       <div id="gas-display"
-        class="flex-1 w-full lg:w-2/3 grid grid-cols-1 lg:grid-cols-3 gap-0.5 text-white font-medium text-sm lg:text-md text-center lg:text-left mt-1 lg:mt-0 whitespace-nowrap overflow-x-auto transition-all duration-500">
+        class="flex-1 w-full lg:w-2/3 grid grid-cols-1 lg:grid-cols-3 gap-0.5 text-white font-medium text-sm lg:text-auto text-center lg:text-left mt-1 lg:mt-0 whitespace-nowrap overflow-x-auto transition-all duration-500">
         <!-- Nội dung động -->
       </div>
     </div>
@@ -139,11 +165,17 @@
             </button>
             <div
               class="absolute left-0 top-full hidden group-hover:block bg-[#2b398b] text-white py-2 w-64 rounded shadow-lg uppercase z-50">
-              <a href="#" class="block px-4 py-2 hover:bg-gray-100">LPG bình 45kg</a>
-              <a href="#" class="block px-4 py-2 hover:bg-gray-100">LPG bình 12kg</a>
-              <a href="#" class="block px-4 py-2 hover:bg-gray-100">Gas bồn</a>
-              <a href="#" class="block px-4 py-2 hover:bg-gray-100">Thi công hệ thống gas công nghiệp</a>
-              <a href="#" class="block px-4 py-2 hover:bg-gray-100">Thi công hệ thống gas bồn</a>
+              <a href="/san-pham-dich-vu/LPG-dan-dung.html" class="block px-4 py-2 hover:bg-gray-100">LPG dân dụng</a>
+              <a href="san-pham-dich-vu/LPG-cong-nghiep.html" class="block px-4 py-2 hover:bg-gray-100">LPG công
+                nghiệp</a>
+              <a href="san-pham-dich-vu/tu-van-thiet-ke-bao-sua-chua-he-thong-gas.html"
+                class="block px-4 py-2 hover:bg-gray-100">Thi công hệ thống gas công nghiệp</a>
+              <a href="san-pham-dich-vu/kiem-dinh-giam-dinh-chat-luong-chai-LPG.html"
+                class="block px-4 py-2 hover:bg-gray-100">Kiểm định, giám
+                định chất lượng chai LPG</a>
+              <a href="san-pham-dich-vu/van-tai-khi-hoa-long-va-cac-san-pham-dau-khi.html"
+                class="block px-4 py-2 hover:bg-gray-100">Vận chuyển
+                LPG</a>
             </div>
           </div>
           <!-- Dropdown: Mạng lưới hoạt động -->
@@ -226,12 +258,9 @@
     </div>
   </nav>
 
-  <!-- Font Awesome (for icons) -->
-  <!-- <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script> -->
-
 
   <!-- Page content -->
-  <div class="w3-content" style="max-width:2000px">
+  <div class="mx-auto w-full" style="max-width:2000px">
     <!-- Swiper -->
     <div class="swiper myBannerSwiper">
       <div class="swiper-wrapper">
@@ -277,23 +306,26 @@
       </p>
 
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-8">
-        <!-- Ảnh 1 -->
-        <div class="flex flex-col items-center pointer">
-          <p class="mb-3 font-semibold">Khí thiên nhiên hoá lỏng</p>
-          <img src="../images/lng.jpg" alt="LNG" class="rounded w-full h-[200px] object-cover" />
-        </div>
-
         <!-- Ảnh 2 -->
-        <div class="flex flex-col items-center pointer">
+        <a href="san-pham-dich-vu/LPG-cong-nghiep.html"
+          class="flex flex-col items-center pointer hover:opacity-80 transition">
           <p class="mb-3 font-semibold">Khí dầu mỏ hoá lỏng</p>
           <img src="../images/lpg_cong_nghiep.png" alt="LPG" class="rounded w-full h-[200px] object-cover" />
-        </div>
+        </a>
+
+        <!-- Ảnh 1 -->
+        <a href="khi-thien-nhien-hoa-long/LNG.html"
+          class="flex flex-col items-center pointer hover:opacity-80 transition">
+          <p class="mb-3 font-semibold">Khí thiên nhiên hoá lỏng</p>
+          <img src="../images/lng.jpg" alt="LNG" class="rounded w-full h-[200px] object-cover" />
+        </a>
 
         <!-- Ảnh 3 -->
-        <div class="flex flex-col items-center pointer">
+        <a href="san-pham-dich-vu/tu-van-thiet-ke-bao-sua-chua-he-thong-gas.html"
+          class="flex flex-col items-center pointer hover:opacity-80 transition">
           <p class="mb-3 font-semibold">Dịch vụ kỹ thuật</p>
           <img src="../images/thiconggas.jpg" alt="Service" class="rounded w-full h-[200px] object-cover" />
-        </div>
+        </a>
       </div>
     </div>
 
@@ -309,16 +341,17 @@
             <!-- Project Card 4 -->
             <div class="swiper-slide h-full">
               <div class="bg-white text-black rounded-lg shadow overflow-hidden h-full flex flex-col min-h-[420px]">
-                <img src="../images/dichvu_3.jpg" alt="Dịch vụ 4" class="w-full h-48 object-cover">
+                <img src="../images/intro_1.png" alt="Dịch vụ 4" class="w-full h-48 object-cover">
                 <div class="p-6 flex-1 flex flex-col">
                   <p class="font-bold text-lg mb-1">LPG bình 12kg</p>
-                  <p class="mb-4 text-sm">Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+                  <p class="mb-4 text-sm">Bình 12kg chủ yếu phục vụ cho nhu cầu tiêu dùng LPG ở quy mô.
+                    nhỏ lẻ như sinh hoạt hàng ngày của hộ gia đình, quán ăn nhỏ, cho các hộ sản xuất sử
+                    dụng nhiên liệu gas nhỏ.</p>
                   <div class="flex justify-center mt-auto">
-                    <button
-                      class="bg-[#2b398b] text-white text-center overflow-hidden no-underline cursor-pointer whitespace-nowrap px-4 py-2 rounded hover:bg-blue-700 transition"
-                      onclick="document.getElementById('ticketMdal').style.display='block'">
+                    <a href="san-pham-dich-vu/LPG-dan-dung.html"
+                      class="inline-block bg-[#2b398b] text-white text-center overflow-hidden no-underline cursor-pointer whitespace-nowrap px-4 py-2 rounded hover:bg-blue-700 transition">
                       Xem chi tiết
-                    </button>
+                    </a>
                   </div>
                 </div>
               </div>
@@ -330,13 +363,31 @@
                 <img src="../images/dichvu_4.jpg" alt="Dịch vụ 5" class="w-full h-48 object-cover">
                 <div class="p-6 flex-1 flex flex-col">
                   <p class="font-bold text-lg mb-1">LPG bình 45kg</p>
-                  <p class="mb-4 text-sm">Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+                  <p class="mb-4 text-sm">Bình 45kg chủ yếu phục vụ cho nhu cầu tiêu dùng ở quy mô lớn như ở
+                    các nhà hàng, khách sạn, trường học, bếp ăn tập thể và các xưởng sản xuất có quy mô nhỏ
+                    và vừa.</p>
                   <div class="flex justify-center mt-auto">
-                    <button
-                      class="bg-[#2b398b] text-white text-center overflow-hidden no-underline cursor-pointer whitespace-nowrap px-4 py-2 rounded hover:bg-blue-700 transition"
-                      onclick="document.getElementById('ticketMdal').style.display='block'">
+                    <a href="san-pham-dich-vu/LPG-cong-nghiep.html"
+                      class="inline-block bg-[#2b398b] text-white text-center overflow-hidden no-underline cursor-pointer whitespace-nowrap px-4 py-2 rounded hover:bg-blue-700 transition">
                       Xem chi tiết
-                    </button>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide h-full">
+              <div class="bg-white text-black rounded-lg shadow overflow-hidden h-full flex flex-col min-h-[420px]">
+                <img src="../images/sanpham_3.jpg" alt="Dịch vụ 4" class="w-full h-48 object-cover">
+                <div class="p-6 flex-1 flex flex-col">
+                  <p class="font-bold text-lg mb-1">Bồn chứa LPG</p>
+                  <p class="mb-4 text-sm">LPG công nghiệp được tồn chứa tại các bồn chứa cố định cung cấp cho các nhà
+                    máy, xí nghiệp sản xuất gốm sứ, gạch men, thủy tinh, chế biến nông sản, thực phẩm…được vận chuyển
+                    bằng phương tiện vận chuyển tầu, xe bồn.</p>
+                  <div class="flex justify-center mt-auto">
+                    <a href="san-pham-dich-vu/LPG-cong-nghiep.html"
+                      class="inline-block bg-[#2b398b] text-white text-center overflow-hidden no-underline cursor-pointer whitespace-nowrap px-4 py-2 rounded hover:bg-blue-700 transition">
+                      Xem chi tiết
+                    </a>
                   </div>
                 </div>
               </div>
@@ -347,13 +398,14 @@
                 <img src="../images/dichvu_1.jpg" alt="Sản xuất LNG" class="w-full h-48 object-cover">
                 <div class="p-6 flex-1 flex flex-col">
                   <p class="font-bold text-lg mb-1">Tư vấn, thiết kế, bảo dưỡng và sửa chữa hệ thống gas</p>
-                  <p class="mb-4 text-sm">Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+                  <p class="mb-4 text-sm">PVGAS LPG cung cấp dịch vụ tư vấn, thiết kế, lắp đặt, bảo dưỡng và sửa chữa hệ
+                    thống gas công nghiệp và dân dụng, đảm bảo an toàn, hiệu quả và tuân thủ nghiêm ngặt các tiêu chuẩn
+                    kỹ thuật và quy định hiện hành.</p>
                   <div class="flex justify-center mt-auto">
-                    <button
-                      class="bg-[#2b398b] text-white text-center overflow-hidden no-underline cursor-pointer whitespace-nowrap px-4 py-2 rounded hover:bg-blue-700 transition"
-                      onclick="document.getElementById('ticketMdal').style.display='block'">
+                    <a href="san-pham-dich-vu/tu-van-thiet-ke-bao-sua-chua-he-thong-gas.html"
+                      class="inline-block bg-[#2b398b] text-white text-center overflow-hidden no-underline cursor-pointer whitespace-nowrap px-4 py-2 rounded hover:bg-blue-700 transition">
                       Xem chi tiết
-                    </button>
+                    </a>
                   </div>
                 </div>
               </div>
@@ -365,13 +417,14 @@
                 <img src="../images/dichvu_2.jpg" alt="Bồn chứa khí" class="w-full h-48 object-cover">
                 <div class="p-6 flex-1 flex flex-col">
                   <p class="font-bold text-lg mb-1">Kiểm định, giám định kỹ thuật an toàn chai chứa LPG</p>
-                  <p class="mb-4 text-sm">Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+                  <p class="mb-4 text-sm">PVGAS LPG cung cấp dịch vụ kiểm định, giám định kỹ thuật an toàn cho chai chứa
+                    LPG theo đúng quy chuẩn nhà nước, nhằm đảm bảo chất lượng, an toàn tuyệt đối trong quá trình lưu trữ
+                    và sử dụng khí hóa lỏng.</p>
                   <div class="flex justify-center mt-auto">
-                    <button
-                      class="bg-[#2b398b] text-white text-center overflow-hidden no-underline cursor-pointer whitespace-nowrap px-4 py-2 rounded hover:bg-blue-700 transition"
-                      onclick="document.getElementById('ticketMdal').style.display='block'">
+                    <a href="san-pham-dich-vu/kiem-dinh-giam-dinh-chat-luong-chai-LPG.html"
+                      class="inline-block bg-[#2b398b] text-white text-center overflow-hidden no-underline cursor-pointer whitespace-nowrap px-4 py-2 rounded hover:bg-blue-700 transition">
                       Xem chi tiết
-                    </button>
+                    </a>
                   </div>
                 </div>
               </div>
@@ -383,13 +436,14 @@
                 <img src="../images/dichvu_3.png" alt="Trạm chiết nạp tại Vũng Tàu" class="w-full h-48 object-cover">
                 <div class="p-6 flex-1 flex flex-col">
                   <p class="font-bold text-lg mb-1">Vận tải khí hoá lỏng và sản phẩm dầu khí</p>
-                  <p class="mb-4 text-sm">Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+                  <p class="mb-4 text-sm">PVGAS LPG cung cấp dịch vụ vận tải với đội
+                    xe chuyên dụng đạt chuẩn an toàn, đảm bảo giao hàng nhanh chóng, đúng tiến độ và tuân thủ nghiêm
+                    ngặt các quy định về vận chuyển hàng nguy hiểm.</p>
                   <div class="flex justify-center mt-auto">
-                    <button
-                      class="bg-[#2b398b] text-white text-center overflow-hidden no-underline cursor-pointer whitespace-nowrap px-4 py-2 rounded hover:bg-blue-700 transition"
-                      onclick="document.getElementById('ticketMdal').style.display='block'">
+                    <a href="san-pham-dich-vu/van-tai-khi-hoa-long-va-cac-san-pham-dau-khi.html"
+                      class="inline-block bg-[#2b398b] text-white text-center overflow-hidden no-underline cursor-pointer whitespace-nowrap px-4 py-2 rounded hover:bg-blue-700 transition">
                       Xem chi tiết
-                    </button>
+                    </a>
                   </div>
                 </div>
               </div>
@@ -404,9 +458,9 @@
     </section>
 
     <!-- The Contact Section -->
-    <div class="max-w-6xl w3-content w3-padding-64" id="contact">
+    <div class="max-w-6xl mx-auto w-full py-16" id="contact">
       <p class="text-3xl uppercase font-semibold text-center">Liên hệ với chúng tôi</p>
-      <p class="w3-opacity text-center"><i>Để lại thông tin của bạn và chúng tôi sẽ liên lạc</i></p>
+      <p class="opacity-60 text-center"><i>Để lại thông tin của bạn và chúng tôi sẽ liên lạc</i></p>
 
       <!-- Flex Container -->
       <div class="flex flex-col md:flex-row gap-10 justify-center items-start mt-6 sm:p-0 px-5 ">
@@ -470,7 +524,7 @@
     <!-- End Page Content -->
   </div>
   <!-- Image of location/map -->
-  <img src="../images/banner_1.png" class="w3-image w-full">
+  <img src="../images/banner_1.png" class="w-full h-auto object-cover">
   <!-- Partners and customers -->
   <div class="max-w-7xl mx-auto py-[64px]">
     <div class="w-full flex items-center justify-center py-6">
@@ -652,9 +706,9 @@
         , Phường Yên Hòa, Quận Cầu Giấy, TP. Hà Nội</p>
       <div class="">
         <a href="https://www.facebook.com/petrovietnamgasMB">
-          <i class="fa fa-facebook-official w3-hover-opacity"></i>
+          <i class="fa fa-facebook-official hover:opacity-70 transition"></i>
         </a>
-        <i class="fa fa-envelope w3-hover-opacity"></i>
+        <i class="fa fa-envelope hover:opacity-70 transition"></i>
       </div>
     </div>
   </footer>
