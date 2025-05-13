@@ -30,9 +30,57 @@
 
     .products-swiper-button-next,
     .products-swiper-button-prev {
-      color: black;
-      width: 40px;
-      height: 40px;
+      color: #fff !important;
+      background: rgba(0, 0, 0, 0.6);
+      border-radius: 50%;
+      width: 36px;
+      height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      top: 50% !important;
+      transform: translateY(-50%);
+      z-index: 10;
+    }
+
+    .products-swiper-button-next:hover,
+    .products-swiper-button-prev:hover {
+      background: rgba(0, 0, 0, 0.5);
+    }
+
+    .products-swiper-button-next::after,
+    .products-swiper-button-prev::after {
+      font-size: 16px;
+    }
+
+    .products-swiper-button-next {
+      left: auto !important;
+    }
+
+    .products-swiper-button-prev {
+      right: auto !important;
+    }
+
+    @media (max-width: 1024px) {
+
+      .products-swiper-button-next,
+      .products-swiper-button-prev {
+        /* right: 8px !important;
+        left: 8px !important;
+        top: auto !important; */
+        /* bottom: -56px !important; */
+        transform: none;
+      }
+
+      .products-swiper-button-next {
+        /* left: 56px !important; */
+        left: auto !important;
+      }
+
+      .products-swiper-button-prev {
+        /* left: 0 !important; */
+        right: auto !important;
+      }
     }
   </style>
 </head>
@@ -210,9 +258,10 @@
     </div>
 
 
-    <!-- The Band Section -->
+    <!-- introduction Section -->
     <div class="max-w-6xl mx-auto text-center py-16 px-4" id="band">
-      <p class="text-3xl font-semibold tracking-wide mb-2">PETROVIETNAM GAS</p>
+      <p class="text-3xl font-semibold tracking-wide mb-2">Công ty Cổ phần Kinh doanh LPG Việt Nam - Chi nhánh miền bắc
+      </p>
       <p class="text-gray-500 mb-6">Đơn vị cung cấp gas công nghiệp chất lượng hàng đầu Việt Nam</p>
       <p class="text-justify text-base text-gray-700">
         Công ty Cổ phần Kinh doanh LPG Việt Nam (PV GAS LPG) là đơn vị duy nhất thuộc Tập đoàn Dầu khí Quốc gia Việt Nam
@@ -248,14 +297,14 @@
       </div>
     </div>
 
-    <!-- The Tour Section -->
+    <!-- Product and Service Section -->
     <section class="bg-[#2b398b] text-white py-16" id="products">
       <div class="max-w-6xl mx-auto px-4 text-center">
         <p class="text-3xl uppercase font-bold mb-2">Sản phẩm và dịch vụ</p>
         <p class="italic text-white/80 mb-8">Chúng tôi đem đến sản phẩm chất lượng và dịch vụ tốt nhất</p>
-
         <!-- Swiper -->
         <div class="swiper productsSwiper">
+          <div class="swiper-button-next products-swiper-button-next"></div>
           <div class="swiper-wrapper">
             <!-- Project Card 4 -->
             <div class="swiper-slide h-full">
@@ -348,9 +397,7 @@
 
 
           </div>
-
           <!-- Add Navigation -->
-          <div class="swiper-button-next products-swiper-button-next"></div>
           <div class="swiper-button-prev products-swiper-button-prev"></div>
         </div>
       </div>
