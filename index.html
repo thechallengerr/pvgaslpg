@@ -108,6 +108,19 @@
     .productsSwiper .swiper-slide button {
       margin-top: auto;
     }
+
+    /* Hiệu ứng submenu mobile */
+    .mobile-submenu {
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.6s;
+    }
+
+    .mobile-submenu.open {
+      max-height: 500px;
+      opacity: 1;
+    }
   </style>
 </head>
 
@@ -153,10 +166,7 @@
       <div class="flex justify-between items-center h-14">
         <div class="hidden md:flex gap-6 items-center uppercase justify-center w-full">
           <a href="#" class="font-semibold :text-gray-200 text-center">Trang chủ</a>
-          <!-- <a href="#about" class="font-semibold :text-gray-200">Giới thiệu</a> -->
-          <!-- <a href="#projects" class="font-semibold :text-gray-200">Dự án</a> -->
 
-          <!-- <a href="#network" class="font-semibold :text-gray-200">Mạng lưới hoạt động</a> -->
 
           <div class="relative group">
             <button class="hover:text-gray-200 focus:outline-none ">
@@ -234,7 +244,7 @@
         </div> -->
 
         <!-- Menu toggle button (RIGHT aligned) -->
-        <button id="menuBtn" class="text-white text-2xl md:hidden m-3 text-right">
+        <button id="menuBtn" class="text-white text-2xl md:hidden m-3 text-right ml-auto">
           <i class="fa fa-bars"></i>
         </button>
       </div>
@@ -242,22 +252,76 @@
 
     <!-- Mobile Menu Slide In -->
     <div id="mobileMenu"
-      class="fixed top-0 right-0 w-64 h-full bg-[#2b398b] text-white transform translate-x-full transition-transform duration-300 z-50">
+      class="fixed top-0 right-0 w-72 h-full bg-[#2b398b] text-white transform translate-x-full transition-transform duration-300 z-50 overflow-y-auto">
       <button id="closeMenuBtn" class="mb-4 text-white text-right w-full">
         <i class="fa fa-times text-xl mr-5 font-regular"></i>
       </button>
-      <nav class="px-6 uppercase text-sm space-y-3">
-        <a href="#" class="block hover:text-green-700">Trang chủ</a>
-        <a href="#about" class="block hover:text-green-700">Giới thiệu</a>
-        <a href="#projects" class="block hover:text-green-700">Dự án</a>
-        <a href="#news" class="block hover:text-green-700">TIn tức</a>
-        <a href="#network" class="block hover:text-green-700">Mạng lưới hoạt động</a>
-        <a href="#contact" class="block hover:text-green-700">Sản phẩm - Dịch vụ</a>
-        <a href="#" class="block hover:text-green-700">Khí dầu mỏ hoá lỏng (LPG)</a>
-        <a href="#" class="block hover:text-green-700">Khí thiên nhiên hoá lỏng (LNG)</a>
-        <a href="#" class="block hover:text-green-700">Dịch vụ</a>
+      <nav class="px-6 uppercase text-sm space-y-1">
+        <a href="#" class="block py-2 hover:text-green-400">Trang chủ</a>
+        <div class="mobile-menu-group">
+          <button
+            class="w-full flex justify-between items-center py-2 hover:text-green-400 focus:outline-none mobile-menu-toggle">
+            <span>Sản phẩm - Dịch vụ</span>
+            <i class="fa fa-caret-down"></i>
+          </button>
+          <div class="mobile-submenu pl-4 space-y-1 bg-[#23306a] rounded-lg py-2">
+            <a href="/san-pham-dich-vu/LPG-dan-dung.html" class="block py-1 hover:text-green-400">LPG dân dụng</a>
+            <a href="san-pham-dich-vu/LPG-cong-nghiep.html" class="block py-1 hover:text-green-400">LPG công nghiệp</a>
+            <a href="/khi-thien-nhien-hoa-long/gioi-thieu-chung.html" class="block py-1 hover:text-green-400">LNG</a>
+            <a href="san-pham-dich-vu/tu-van-thiet-ke-bao-sua-chua-he-thong-gas.html"
+              class="block py-1 hover:text-green-400">Thi công hệ thống gas công nghiệp</a>
+            <a href="san-pham-dich-vu/kiem-dinh-giam-dinh-chat-luong-chai-LPG.html"
+              class="block py-1 hover:text-green-400">Kiểm định, giám định chất lượng chai LPG</a>
+            <a href="san-pham-dich-vu/van-tai-khi-hoa-long-va-cac-san-pham-dau-khi.html"
+              class="block py-1 hover:text-green-400">Vận chuyển LPG</a>
+          </div>
+        </div>
+        <div class="mobile-menu-group">
+          <button
+            class="w-full flex justify-between items-center py-2 hover:text-green-400 focus:outline-none mobile-menu-toggle">
+            <span>Mạng lưới hoạt động</span>
+            <i class="fa fa-caret-down"></i>
+          </button>
+          <div class="mobile-submenu pl-4 space-y-1 bg-[#23306a] rounded-lg py-2">
+            <a href="/mang-luoi-hoat-dong/he-thong-chi-nhanh.html" class="block py-1 hover:text-green-400">Hệ thống chi
+              nhánh</a>
+            <a href="/mang-luoi-hoat-dong/he-thong-tram-chiet-nap.html" class="block py-1 hover:text-green-400">Hệ thống
+              trạm chiết nạp</a>
+            <a href="/mang-luoi-hoat-dong/he-thong-kho-chua.html" class="block py-1 hover:text-green-400">Hệ thống kho
+              chứa</a>
+            <a href="/mang-luoi-hoat-dong/he-thong-tt-son-sua-kiem-dinh.html" class="block py-1 hover:text-green-400">Hệ
+              thống trung tâm sơn sửa và kiểm định bình gas</a>
+          </div>
+        </div>
+        <div class="mobile-menu-group">
+          <button
+            class="w-full flex justify-between items-center py-2 hover:text-green-400 focus:outline-none mobile-menu-toggle">
+            <span>Về chúng tôi</span>
+            <i class="fa fa-caret-down"></i>
+          </button>
+          <div class="mobile-submenu pl-4 space-y-1 bg-[#23306a] rounded-lg py-2">
+            <a href="/ve-chung-toi/gioi-thieu-chung.html" class="block py-1 hover:text-green-400">Giới thiệu chung</a>
+            <a href="/ve-chung-toi/hinh-thanh-va-phat-trien.html" class="block py-1 hover:text-green-400">Lịch sử hình
+              thành</a>
+            <a href="/ve-chung-toi/hinh-thanh-va-phat-trien.html" class="block py-1 hover:text-green-400">Tầm nhìn và sứ
+              mệnh</a>
+            <a href="/ve-chung-toi/lien-he.html" class="block py-1 hover:text-green-400">Liên hệ</a>
+          </div>
+        </div>
+        <a href="#contact" class="block py-2 hover:text-green-400">Liên hệ</a>
+
       </nav>
+
     </div>
+    <script>
+      // Mobile menu submenu toggle with smooth animation
+      document.querySelectorAll('.mobile-menu-toggle').forEach(btn => {
+        btn.addEventListener('click', function () {
+          const submenu = this.parentElement.querySelector('.mobile-submenu');
+          submenu.classList.toggle('open');
+        });
+      });
+    </script>
   </nav>
 
 
