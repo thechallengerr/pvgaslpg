@@ -31,7 +31,6 @@ form.addEventListener('submit', async function (e) {
   const phone = this.querySelector('input[placeholder="Số điện thoại"]');
   const email = this.querySelector('input[placeholder="Email"]');
   const message = this.querySelector('textarea');
-  const captchaInput = document.getElementById("captchaInput");
 
   let isValid = true;
 
@@ -41,17 +40,7 @@ form.addEventListener('submit', async function (e) {
   if (email.value.trim() && !isValidEmail(email.value)) {
     showError(email, 'Email không hợp lệ'); isValid = false;
   }
-  if (!validateCaptcha(captchaInput.value)) {
-    showError(captchaInput, 'Mã xác nhận không đúng');
-    generateCaptcha();
-    isValid = false;
-  }
 
-  // const lastSubmit = localStorage.getItem("lastSubmit");
-  // if (lastSubmit && Date.now() - Number(lastSubmit) < 3600000) {
-  //   alert("Đã có lỗi xảy ra, hãy thử lại sau 60 phút");
-  //   return;
-  // }
 
   if (!isValid) return;
 

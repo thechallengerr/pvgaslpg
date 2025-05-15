@@ -81,20 +81,7 @@ window.onclick = function (event) {
   }
 }
 
-// Captcha
-let currentCaptcha = '';
 
-function generateCaptcha() {
-  const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
-  currentCaptcha = Array.from({ length: 6 }, () => chars[Math.floor(Math.random() * chars.length)]).join('');
-  document.getElementById("captchaText").innerText = currentCaptcha;
-}
-
-function validateCaptcha(input) {
-  return input.toUpperCase() === currentCaptcha;
-}
-
-generateCaptcha(); // khởi tạo ban đầu
 
 // Scroll Top
 const backToTopBtn = document.getElementById("backToTopBtn");

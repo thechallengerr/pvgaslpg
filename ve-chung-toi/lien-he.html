@@ -107,11 +107,6 @@
             <input type="email" placeholder="Email" class="w-full border rounded px-4 py-2" />
           </div>
           <textarea placeholder="Lời nhắn" class="w-full border px-4 py-2 h-20 resize-none"></textarea>
-          <div class="flex items-center gap-4">
-            <input type="text" id="captchaInput" placeholder="Nhập mã xác nhận"
-              class="w-full border rounded px-4 py-2" />
-            <span id="captchaText" class="font-semibold text-lg select-none border px-2 py-2 bg-white"></span>
-          </div>
           <button type="submit"
             class="mt-4 px-6 py-2 text-white rounded cursor-pointer hover:bg-blue-700 transition-all"
             style="opacity:1;background-color: #2b398b;">Gửi</button>
@@ -217,19 +212,10 @@
     // Captcha
 
     document.addEventListener('DOMContentLoaded', function () {
-      let currentCaptcha = '';
 
-      function generateCaptcha() {
-        const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
-        currentCaptcha = Array.from({ length: 6 }, () => chars[Math.floor(Math.random() * chars.length)]).join('');
-        document.getElementById("captchaText").innerText = currentCaptcha;
-      }
 
-      function validateCaptcha(input) {
-        return input.toUpperCase() === currentCaptcha;
-      }
 
-      generateCaptcha(); // khởi tạo ban đầu
+
       // Đảm bảo nút gửi luôn rõ ràng
       const submitBtn = document.querySelector('button[type=\"submit\"]');
       if (submitBtn) {
@@ -271,7 +257,6 @@
         const phone = this.querySelector('input[placeholder="Số điện thoại"]');
         const email = this.querySelector('input[placeholder="Email"]');
         const message = this.querySelector('textarea');
-        const captchaInput = document.getElementById("captchaInput");
 
         let isValid = true;
 
@@ -281,11 +266,7 @@
         if (email.value.trim() && !isValidEmail(email.value)) {
           showError(email, 'Email không hợp lệ'); isValid = false;
         }
-        if (!validateCaptcha(captchaInput.value)) {
-          showError(captchaInput, 'Mã xác nhận không đúng');
-          generateCaptcha();
-          isValid = false;
-        }
+
         if (!isValid) return;
 
         try {
