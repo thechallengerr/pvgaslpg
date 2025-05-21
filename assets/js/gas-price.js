@@ -16,9 +16,9 @@ function createTableRow(area, price12, price45) {
   row.className = 'even:bg-blue-50';
 
   row.innerHTML = `
-      <td class="px-3 py-2 border border-gray-300 font-semibold">${area}</td>
-      <td class="px-3 py-2 border border-gray-300">${price12}</td>
-      <td class="px-3 py-2 border border-gray-300">${price45}</td>
+      <td class="px-3 py-2 font-semibold">${area}</td>
+      <td class="px-3 py-2">${price12}</td>
+      <td class="px-3 py-2">${price45}</td>
   `;
 
   return row;
@@ -50,7 +50,7 @@ async function initGasPriceTable() {
   // Animation function
   function animate() {
     if (!paused) {
-      position -= 0.3; // Slower speed
+      position -= 0.25; // Slower speed
       if (position <= -totalHeight) {
         position = 0;
       }
