@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
-Sitemap: https://pvgaslpg.vn/sitemap.xml
+Sitemap: https://www.pvgasmienbac.com.vn/sitemap.xml
 
 # Disallow admin and private areas
 Disallow: /admin/
