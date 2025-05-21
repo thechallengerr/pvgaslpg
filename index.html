@@ -538,6 +538,40 @@
       </div>
     </section>
 
+    <!-- Gas Price Section -->
+    <section class="bg-white py-16">
+      <div class="max-w-6xl mx-auto px-4">
+        <p class="text-3xl font-semibold text-center mb-8 uppercase text-[#000]">Bảng giá bán lẻ gas </p>
+        <div class="flex flex-col lg:flex-row gap-8 items-stretch">
+          <!-- Left: Image -->
+          <div class="lg:w-1/2">
+            <img src="../images/intro_1.png" alt="Gas Price" class="w-full h-full object-cover rounded-lg shadow-lg">
+          </div>
+          <!-- Right: Price Table -->
+          <div class="lg:w-1/2">
+            <table class="min-w-full border border-gray-300 border-collapse text-sm"
+              style="table-layout: fixed; width: 100%;">
+              <thead class="bg-[#2b398b] text-white">
+                <tr>
+                  <th class="px-3 py-2 border border-gray-300">Khu vực</th>
+                  <th class="px-3 py-2 border border-gray-300">Bình 12kg</th>
+                  <th class="px-3 py-2 border border-gray-300">Bình 45kg</th>
+                </tr>
+              </thead>
+            </table>
+            <div class="overflow-hidden relative" style="height: 400px;">
+              <table class="min-w-full border border-gray-300 border-collapse text-sm"
+                style="table-layout: fixed; width: 100%;">
+                <tbody id="gasPriceTableBody" class="relative">
+                  <!-- Dynamic content will be inserted here -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- The Contact Section -->
     <div class="max-w-6xl mx-auto w-full py-16" id="contact">
       <p class="text-3xl uppercase font-semibold text-center">Liên hệ với chúng tôi</p>
@@ -779,6 +813,7 @@
 
   <script src="./assets/js/validation.js"></script>
   <script src="./assets/js/main.js"></script>
+  <script src="./assets/js/gas-price.js"></script>
 </body>
 
 </html>

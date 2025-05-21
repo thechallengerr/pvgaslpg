@@ -73,13 +73,6 @@ const swiper = new Swiper(".myBannerSwiper", {
 });
 
 
-// When the user clicks anywhere outside of the modal, close it
-var modal = document.getElementById('ticketModal');
-window.onclick = function (event) {
-  if (event.target == modal) {
-    modal.style.display = "none";
-  }
-}
 
 
 
@@ -154,16 +147,6 @@ document.addEventListener('DOMContentLoaded', function () {
                       <td class="px-3 py-2 border border-gray-300">021 0381 8436</td>
                     </tr>
                     <tr class="even:bg-blue-50">
-                      <td class="px-3 py-2 border border-gray-300 font-semibold">PV GAS LPG Thái Nguyên</td>
-                      <td class="px-3 py-2 border border-gray-300">Cụm CN số 5, P Tân Thành, TP Thái Nguyên</td>
-                      <td class="px-3 py-2 border border-gray-300">020 8373 4555</td>
-                    </tr>
-                    <tr class="even:bg-blue-50">
-                      <td class="px-3 py-2 border border-gray-300 font-semibold">PV GAS LPG Hoà Bình</td>
-                      <td class="px-3 py-2 border border-gray-300">Tổ 8, P Thái Bình, TP Hoà Bình, Tỉnh Hoà Bình</td>
-                      <td class="px-3 py-2 border border-gray-300">021 8385 3333</td>
-                    </tr>
-                    <tr class="even:bg-blue-50">
                       <td class="px-3 py-2 border border-gray-300 font-semibold">PV GAS LPG Bắc Giang</td>
                       <td class="px-3 py-2 border border-gray-300">Lô E19 đường Trần Quang Khải, P Thọ Xương, TP Bắc Giang, Tỉnh Bắc Giang</td>
                       <td class="px-3 py-2 border border-gray-300">020 4353 5566</td>
@@ -172,11 +155,6 @@ document.addEventListener('DOMContentLoaded', function () {
                       <td class="px-3 py-2 border border-gray-300 font-semibold">PV GAS LPG Duyên Hải</td>
                       <td class="px-3 py-2 border border-gray-300">G6, đường D4, KCN Hoà Xá, P Mỹ Xá, TP Nam Định</td>
                       <td class="px-3 py-2 border border-gray-300">022 8386 8669</td>
-                    </tr>
-                    <tr class="even:bg-blue-50">
-                      <td class="px-3 py-2 border border-gray-300 font-semibold">PV GAS LPG Quảng Ninh</td>
-                      <td class="px-3 py-2 border border-gray-300">Số nhà 188, đường Trần Phú, tổ 15, P Cẩm Thành, TP Cẩm Phả, tỉnh Quảng Ninh</td>
-                      <td class="px-3 py-2 border border-gray-300">020 3393 8818</td>
                     </tr>
                   </tbody>
                 </table>
