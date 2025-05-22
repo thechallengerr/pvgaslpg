@@ -50,7 +50,7 @@ async function initGasPriceTable() {
   // Animation function
   function animate() {
     if (!paused) {
-      position -= 0.25; // Slower speed
+      position -= 0.5; // Slower speed
       if (position <= -totalHeight) {
         position = 0;
       }
