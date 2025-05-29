@@ -1,117 +1,119 @@
 // document.addEventListener("DOMContentLoaded", function () {
-// display gas price top of the page
-const display = document.getElementById('gas-display');
-let gasData = [];
-let index = 0;
 
-async function loadGasPrices() {
-  const res = await fetch('./assets/data/gasprice.json');
-  gasData = await res.json();
-  showNext();
-  setInterval(showNext, 4500);
-}
+// Tabs logic for network section
+document.addEventListener('DOMContentLoaded', function () {
+  // display gas price top of the page
+  const display = document.getElementById('gas-display');
+  let gasData = [];
+  let index = 0;
 
-function showNext() {
-  if (!gasData.length) return;
+  async function loadGasPrices() {
+    const res = await fetch('./assets/data/gasprice.json');
+    gasData = await res.json();
+    showNext();
+    setInterval(showNext, 4500);
+  }
 
-  const item = gasData[index % gasData.length];
-  display.classList.remove('opacity-100', 'translate-y-0');
-  display.classList.add('opacity-0', 'translate-y-full');
+  function showNext() {
+    if (!gasData.length) return;
 
-  setTimeout(() => {
-    if (window.innerWidth < 1024) { // mobile/tablet
-      display.innerHTML = `<div><b>${item.area}</b> - Bình 12kg: <b>${item.price12}</b> - Bình 45kg: <b>${item.price45}</b></div>`;
-    } else { // desktop
-      display.innerHTML = `
+    const item = gasData[index % gasData.length];
+    display.classList.remove('opacity-100', 'translate-y-0');
+    display.classList.add('opacity-0', 'translate-y-full');
+
+    setTimeout(() => {
+      if (window.innerWidth < 1024) { // mobile/tablet
+        display.innerHTML = `<div><b>${item.area}</b> - Bình 12kg: <b>${item.price12}</b> - Bình 45kg: <b>${item.price45}</b></div>`;
+      } else { // desktop
+        display.innerHTML = `
             <div><b>${item.area}</b></div>
             <div>Bình 12kg: <b>${item.price12}</b></div>
             <div>Bình 45kg: <b>${item.price45}</b></div>
           `;
-    }
-    display.classList.remove('opacity-0', 'translate-y-full');
-    display.classList.add('opacity-100', 'translate-y-0');
-  }, 200);
+      }
+      display.classList.remove('opacity-0', 'translate-y-full');
+      display.classList.add('opacity-100', 'translate-y-0');
+    }, 200);
 
-  index++;
-}
-
-loadGasPrices();
-
-// Handle mobile menu
-const menuBtn = document.getElementById('menuBtn');
-const closeMenuBtn = document.getElementById('closeMenuBtn');
-const mobileMenu = document.getElementById('mobileMenu');
-console.log(mobileMenu.classList);
-
-
-if (menuBtn && closeMenuBtn && mobileMenu) {
-  menuBtn.addEventListener('click', () => {
-    mobileMenu.classList.remove('translate-x-full');
-  });
-
-  closeMenuBtn.addEventListener('click', () => {
-    mobileMenu.classList.add('translate-x-full');
-  });
-} else {
-  console.error("❌ Một hoặc nhiều phần tử không tồn tại.");
-}
-
-const swiper = new Swiper(".myBannerSwiper", {
-  loop: true,
-  autoplay: {
-    delay: 3000,
-    disableOnInteraction: false,
-  },
-  pagination: {
-    el: ".banner-swiper-pagination",
-    clickable: true,
-  },
-  navigation: {
-    nextEl: ".banner-swiper-button-next",
-    prevEl: ".banner-swiper-button-prev",
-  },
-});
-
-
-
-
-
-// Scroll Top
-const backToTopBtn = document.getElementById("backToTopBtn");
-
-window.addEventListener("scroll", () => {
-  if (window.scrollY > 300) {
-    backToTopBtn.classList.remove("hidden");
-  } else {
-    backToTopBtn.classList.add("hidden");
+    index++;
   }
-});
 
-backToTopBtn.addEventListener("click", () => {
-  window.scrollTo({ top: 0, behavior: "smooth" });
-})
+  loadGasPrices();
 
-// Initialize Products Swiper
-const productsSwiper = new Swiper(".productsSwiper", {
-  slidesPerView: 1,
-  spaceBetween: 30,
-  loop: true,
-  navigation: {
-    nextEl: ".products-swiper-button-next",
-    prevEl: ".products-swiper-button-prev",
-  },
-  breakpoints: {
-    640: {
-      slidesPerView: 2,
+  // Handle mobile menu
+  const menuBtn = document.getElementById('menuBtn');
+  const closeMenuBtn = document.getElementById('closeMenuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  console.log(mobileMenu.classList);
+
+
+  if (menuBtn && closeMenuBtn && mobileMenu) {
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.remove('translate-x-full');
+    });
+
+    closeMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.add('translate-x-full');
+    });
+  } else {
+    console.error("❌ Một hoặc nhiều phần tử không tồn tại.");
+  }
+
+
+
+
+
+
+
+  // Scroll Top
+  const backToTopBtn = document.getElementById("backToTopBtn");
+
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 300) {
+      backToTopBtn.classList.remove("hidden");
+    } else {
+      backToTopBtn.classList.add("hidden");
+    }
+  });
+
+  backToTopBtn.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  })
+
+  // Initialize Products Swiper
+  const productsSwiper = new Swiper(".productsSwiper", {
+    slidesPerView: 1,
+    spaceBetween: 30,
+    loop: true,
+    navigation: {
+      nextEl: ".products-swiper-button-next",
+      prevEl: ".products-swiper-button-prev",
     },
-    1024: {
-      slidesPerView: 3,
+    breakpoints: {
+      640: {
+        slidesPerView: 2,
+      },
+      1024: {
+        slidesPerView: 3,
+      },
     },
-  },
-});
+  });
 
-// Tabs logic for network section
-document.addEventListener('DOMContentLoaded', function () {
+  const swiper = new Swiper(".myBannerSwiper", {
+    loop: true,
+    autoplay: {
+      delay: 3000,
+      disableOnInteraction: false,
+    },
+    pagination: {
+      el: ".banner-swiper-pagination",
+      clickable: true,
+    },
+    navigation: {
+      nextEl: ".banner-swiper-button-next",
+      prevEl: ".banner-swiper-button-prev",
+    },
+  });
 
   const tabBtns = document.querySelectorAll('.network-tab');
   const tabContents = document.getElementById('networkTabContents');
