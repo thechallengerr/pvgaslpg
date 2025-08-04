@@ -299,4 +299,22 @@ document.addEventListener('DOMContentLoaded', function () {
   });
   // Khởi tạo tab đầu tiên
   renderTab('branches');
+
+  // Set current month and year for price period
+  function updatePricePeriod() {
+    const now = new Date();
+    const month = now.getMonth() + 1; // getMonth() returns 0-11, so add 1
+    const year = now.getFullYear();
+
+    const monthElement = document.querySelector('.price-period .month');
+    const yearElement = document.querySelector('.price-period .year');
+
+    if (monthElement && yearElement) {
+      monthElement.textContent = month.toString().padStart(2, '0');
+      yearElement.textContent = year.toString();
+    }
+  }
+
+  // Update price period on page load
+  updatePricePeriod();
 });
